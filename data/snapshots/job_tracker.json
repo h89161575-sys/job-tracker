@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-04T21:57:35.909538Z",
+  "timestamp": "2026-12-05T03:36:04.463682Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
-        "last_success": "2026-12-04T21:57:35.909538Z",
+        "last_success": "2026-12-05T03:36:04.463682Z",
         "last_error": null,
         "count": 8
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-04T21:57:35.909538Z",
+        "last_success": "2026-12-05T03:36:04.463682Z",
         "last_error": null,
         "count": 0
       },
       "uniqa": {
         "label": "UNIQA",
-        "last_success": "2026-12-04T21:57:35.909538Z",
+        "last_success": "2026-12-05T03:36:04.463682Z",
         "last_error": null,
         "count": 3
       },
@@ -29,19 +29,19 @@
       },
       "derstandard": {
         "label": "DER STANDARD Jobs",
-        "last_success": "2026-12-04T21:57:35.909538Z",
+        "last_success": "2026-12-05T03:36:04.463682Z",
         "last_error": null,
-        "count": 7
+        "count": 8
       },
       "karriere_at": {
         "label": "karriere.at",
-        "last_success": "2026-12-04T21:57:35.909538Z",
+        "last_success": "2026-12-05T03:36:04.463682Z",
         "last_error": null,
-        "count": 62
+        "count": 61
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-04T21:57:35.909538Z",
+        "last_success": "2026-12-05T03:36:04.463682Z",
         "last_error": null,
         "count": 33
       }
@@ -318,6 +318,16 @@
         "fingerprint": "c13821257945a9e433503cacade7e3bba0e733dabef887834354157df38997bb"
       },
       {
+        "id": "derstandard:5412f64a-ac4f-38a5-a39b-f3a8429d9726",
+        "source": "derstandard",
+        "title": "Bid Manager (m,w,d)",
+        "company": "ISG Personalmanagement GmbH",
+        "location": "1030 Wien, Home-Office",
+        "url": "https://jobs.derstandard.at/job/5412f64a-ac4f-38a5-a39b-f3a8429d9726",
+        "first_seen": "2026-12-05T03:36:09.590606Z",
+        "fingerprint": "4fa7ef6b048cdd24383cedda3e7437dbda78c22cf3591a03a7693b88210f512a"
+      },
+      {
         "id": "derstandard:c367ba97-b6ff-3879-b9e9-b0440ea72727",
         "source": "derstandard",
         "title": "Manager:in Tax/ Steuerberater:in (m/w/d)",
@@ -368,34 +378,6 @@
         "fingerprint": "54a5e0c53237c9e5a88159090ba5f42e09ebd2a725a708bcd29dc982f538a626"
       },
       {
-        "id": "karriere_at:10039040",
-        "source": "karriere_at",
-        "title": "Legal Counsel",
-        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10039040",
-        "salary": "ab 50.000 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
-        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
-        "first_seen": "2026-11-12T18:25:54.746956Z",
-        "fingerprint": "daaa59b09132368d16416109fd6546123f1d78074ea70ac56be8397540358b8f"
-      },
-      {
-        "id": "karriere_at:10037165",
-        "source": "karriere_at",
-        "title": "Senior Rechtsanwaltsanwärter*in (m/w/d) - Arbeitsrecht",
-        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10037165",
-        "salary": "ab 5.000 € monatlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
-        "snippet": "Arbeitsrechtliche Prozessführung, Vorbereitung von Verträgen und Begleitung von Umstrukturierungen. Mindestens zwei Jahre Erfahrung im Arbeitsrecht und ausgezeichnete Englischkenntnisse sind erforderlich. Bietet exzellente Entwicklungsmöglichkeiten.",
-        "first_seen": "2026-11-27T21:07:53.829579Z",
-        "fingerprint": "1f5dfa047befb05f213a19a2fb54a5200b85d560d293b1c585e71da96bd09ef7"
-      },
-      {
         "id": "karriere_at:10039793",
         "source": "karriere_at",
         "title": "Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in",
@@ -404,10 +386,24 @@
         "url": "https://www.karriere.at/jobs/10039793",
         "salary": "ab 2.500 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Selbstständige Unterstützung von Jurist:innen bei Zivilverfahren, Aktenverwaltung in ADVOKAT, Fristenmanagement. Abgeschlossene Lehre zur:m Rechtskanzleiassistent:in oder Matura, Erfahrung mit WebERV und ADVOKAT. Hervorragende Weiterbildungsmöglichkeiten.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "3427d2d1947c9ae1a29d1bf087fb94552299955f9fd9b8233f79dc0cb54a6ea7"
+        "fingerprint": "65d6c5e1b211587fccd05db6166d453db8cf3066b109f45c49183e7b35cc441c"
+      },
+      {
+        "id": "karriere_at:10039040",
+        "source": "karriere_at",
+        "title": "Legal Counsel",
+        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10039040",
+        "salary": "ab 50.000 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "vor 7 Tagen veröffentlicht",
+        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
+        "first_seen": "2026-11-12T18:25:54.746956Z",
+        "fingerprint": "ddc7ff39c64fa205c93f22586ba67cad6586d8071fd74f18dec58eedd08458d9"
       },
       {
         "id": "karriere_at:10039429",
@@ -424,6 +420,34 @@
         "fingerprint": "5ad4953fc59eb745c8ab89f5e9e35d8a8ad91cd2af221d414aa1a6da6e142f62"
       },
       {
+        "id": "karriere_at:10037352",
+        "source": "karriere_at",
+        "title": "Schadenreferent / Jurist (m/w/d) im Versicherungsinnendienst",
+        "company": "T. Knoblich Versicherungsmakler GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10037352",
+        "salary": "ab 50.400 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Eigenständige Bearbeitung von Schadenfällen, Prüfung von Versicherungsbedingungen und Kommunikation mit Beteiligten. Abgeschlossene Ausbildung im Versicherungsbereich oder Studium der Rechtswissenschaften erforderlich. Einsatz und Weiterentwicklung versicherungsfachlicher Kenntnisse.",
+        "first_seen": "2026-10-28T14:28:22.685663Z",
+        "fingerprint": "57af85ef340abf5518a7682b2547c94ecc726bcca969605d838b9bacfd13954d"
+      },
+      {
+        "id": "karriere_at:10036425",
+        "source": "karriere_at",
+        "title": "Rechtsanwaltsanwärter:in im Bereich IP/IT/Datenschutz (w/m/d",
+        "company": "DORDA Rechtsanwälte GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10036425",
+        "salary": "4.300 € – 4.800 € monatlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Beratung zu AI, E-Commerce, Digitalisierung und New Tech. Unterstützung im Datenschutz, Begleitung bei Data Breaches. Ausgezeichnete Deutsch- und Englischkenntnisse. Weiterbildungsmöglichkeiten.",
+        "first_seen": "2026-10-19T15:01:03.627689Z",
+        "fingerprint": "6d172ab8301f290d117798b499768f11c2dbeb94f3e3df235dfdb02546be9bbe"
+      },
+      {
         "id": "karriere_at:10038473",
         "source": "karriere_at",
         "title": "Rechtsanwaltsanwärter:in",
@@ -432,10 +456,10 @@
         "url": "https://www.karriere.at/jobs/10038473",
         "salary": "ab 55.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Beratung nationaler/internationaler Mandanten in Zivil- und Unternehmensrecht, Analyse von Chancen/Risiken, Erstellung von Gutachten. 2-4 Jahre Berufserfahrung im Bereich Dispute Resolution erforderlich. Flexible Arbeitszeiten und Homeoffice.",
         "first_seen": "2026-11-14T23:10:25.961169Z",
-        "fingerprint": "5e05688e24e8055902accc8759bf1ec03e33b821e7cbeac25aafe7b084c12282"
+        "fingerprint": "c426a795dcfa6e2775c42da9e83fc8bcc982821a147e283a27772fe99140f3f5"
       },
       {
         "id": "karriere_at:10041092",
@@ -446,10 +470,10 @@
         "url": "https://www.karriere.at/jobs/10041092",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Beratung bei Kapitalmarkttransaktionen und Finanzierungen. Abgeschlossenes Jurastudium und sehr gute Deutsch-/Englischkenntnisse erforderlich. Mitarbeit an komplexen Projekten in einem internationalen Umfeld.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "0b7b87062b61e18a337d4f7b14648aaada078ad74b2d5f22416bd75c4c8d1267"
+        "fingerprint": "4b75bfe294fe297401a0f105db65a1c570424f6bdca352083b220e2fc1578c57"
       },
       {
         "id": "karriere_at:10040987",
@@ -488,10 +512,10 @@
         "url": "https://www.karriere.at/jobs/10038412",
         "salary": "ab 60.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
+        "published_at": "vor 3 Tagen veröffentlicht",
         "snippet": "Bearbeitung von Themen des öffentlichen Rechts, insbesondere Energierecht. Direkter Kontakt mit Marktteilnehmern, Verfahrensführung und Erstellung von Schriftsätzen. Mindestens dreijährige Berufserfahrung im öffentlichen Recht erforderlich. Unterstützung bei fachlicher und persönlicher Weiterentwicklung.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "8083ccbbb705504793b27b5f6563b0b38e9436867734ae384c207faac0600ec1"
+        "fingerprint": "851bcff4bc679f9c170a45499059b248214e75eb6eb6c44476ebcc5288050c9f"
       },
       {
         "id": "karriere_at:10032139",
@@ -502,10 +526,10 @@
         "url": "https://www.karriere.at/jobs/10032139",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
+        "published_at": "vor 3 Tagen veröffentlicht",
         "snippet": "Rechtsberatung nationaler/internationaler Mandanten, Start-ups, Investoren, Private Clients, Stiftungen, M&A, Corporate Clients. Studium Rechtswissenschaften/Wirtschaftsrecht erforderlich. Ausgezeichnete Englischkenntnisse. Exzellente Entwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "4dfe1f598a35e5588f57d22f4886f258e3cbbb9effe0ba12f8ffb30cfcec7e13"
+        "fingerprint": "f4a6899ea78b47a84d9fa5d81053d9bd8a5d998db4119cc8ae6b81596f475e24"
       },
       {
         "id": "karriere_at:10039075",
@@ -516,10 +540,10 @@
         "url": "https://www.karriere.at/jobs/10039075",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 3 Tagen veröffentlicht",
+        "published_at": "vor 4 Tagen veröffentlicht",
         "snippet": "Beratung nationaler/internationaler Unternehmen im Arbeitsrecht, Prozessführung, M&A, Umstrukturierungen. KI-Tools im Mandatsgeschäft. Abgeschlossene Gerichtspraxis. Weiterbildungsmöglichkeiten.",
         "first_seen": "2026-11-13T12:34:22.715739Z",
-        "fingerprint": "6618d39ae2173ac74d6623fd2a260ab3f21d67a918817ac3bf46d7b1dd1e4a55"
+        "fingerprint": "17ef241f07476360350d32b33fc40e5f07f3c43453c46945c4bed820c25e9022"
       },
       {
         "id": "karriere_at:10038424",
@@ -530,10 +554,10 @@
         "url": "https://www.karriere.at/jobs/10038424",
         "salary": "ab 60.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 3 Tagen veröffentlicht",
+        "published_at": "vor 4 Tagen veröffentlicht",
         "snippet": "Bearbeitung von Themen im Energierecht, Konsumentenschutz und Vertragsrecht. Verfahrensführung und Erstellung von Schriftsätzen. Abgeschlossenes Studium der Rechtswissenschaften mit mindestens 3 Jahren Berufserfahrung. Fließende Englischkenntnisse. Weiterentwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "a60901e79a8237d247216e2d7bdc1551d39991b8148035a522cb04b16361261c"
+        "fingerprint": "7e344f7d9d83dcd85229b1aa85aa53b664716f295edeba581ce372e86199f7a0"
       },
       {
         "id": "karriere_at:10040612",
@@ -558,10 +582,24 @@
         "url": "https://www.karriere.at/jobs/10036699",
         "salary": "ab 3.599,53 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Juristische Beratung, Vertragsgestaltung und Datenschutzrechtliche Fragestellungen. Mindestens 3-5 Jahre Berufserfahrung im Wirtschaftsrecht und Datenschutz. Vertiefung juristischen und wirtschaftlichen Wissens.",
         "first_seen": "2026-10-21T10:19:21.070128Z",
-        "fingerprint": "131df5307ea3f8c18af48e021d1eb66971295f87bfb5835581f2f51c24e116f2"
+        "fingerprint": "b4df9ca3094aff00df9917065d931874685e43db3113de8d26d613359d8e8c19"
+      },
+      {
+        "id": "karriere_at:10037165",
+        "source": "karriere_at",
+        "title": "Senior Rechtsanwaltsanwärter*in (m/w/d) - Arbeitsrecht",
+        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10037165",
+        "salary": "ab 5.000 € monatlich",
+        "employment_type": "Vollzeit",
+        "published_at": "vor 7 Tagen veröffentlicht",
+        "snippet": "Arbeitsrechtliche Prozessführung, Vorbereitung von Verträgen und Begleitung von Umstrukturierungen. Mindestens zwei Jahre Erfahrung im Arbeitsrecht und ausgezeichnete Englischkenntnisse sind erforderlich. Bietet exzellente Entwicklungsmöglichkeiten.",
+        "first_seen": "2026-11-27T21:07:53.829579Z",
+        "fingerprint": "eb57dceb70aa7f28f773d6a1dbfb4e1518e0bc986a432d6a84a2eee40329b5b0"
       },
       {
         "id": "karriere_at:10039124",
@@ -578,48 +616,6 @@
         "fingerprint": "5f4ebeb92280861dded3ca6cc63f7cc6dee62482a3b670d98fb6167e96ec16e1"
       },
       {
-        "id": "karriere_at:10037352",
-        "source": "karriere_at",
-        "title": "Schadenreferent / Jurist (m/w/d) im Versicherungsinnendienst",
-        "company": "T. Knoblich Versicherungsmakler GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10037352",
-        "salary": "ab 50.400 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "25.11.2026",
-        "snippet": "Eigenständige Bearbeitung von Schadenfällen, Prüfung von Versicherungsbedingungen und Kommunikation mit Beteiligten. Abgeschlossene Ausbildung im Versicherungsbereich oder Studium der Rechtswissenschaften erforderlich. Einsatz und Weiterentwicklung versicherungsfachlicher Kenntnisse.",
-        "first_seen": "2026-10-28T14:28:22.685663Z",
-        "fingerprint": "1caecf33df4ae52ac3c0279ac1091b12d43e19c063d39950decb4e811bf47f79"
-      },
-      {
-        "id": "karriere_at:10036425",
-        "source": "karriere_at",
-        "title": "Rechtsanwaltsanwärter:in im Bereich IP/IT/Datenschutz (w/m/d",
-        "company": "DORDA Rechtsanwälte GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10036425",
-        "salary": "4.300 € – 4.800 € monatlich",
-        "employment_type": "Vollzeit",
-        "published_at": "25.11.2026",
-        "snippet": "Beratung zu AI, E-Commerce, Digitalisierung und New Tech. Unterstützung im Datenschutz, Begleitung bei Data Breaches. Ausgezeichnete Deutsch- und Englischkenntnisse. Weiterbildungsmöglichkeiten.",
-        "first_seen": "2026-10-19T15:01:03.627689Z",
-        "fingerprint": "6578a62a2bfaf5289b3e12e2227e1b461277e10793b881d42ae0679ee77a8059"
-      },
-      {
-        "id": "karriere_at:10038193",
-        "source": "karriere_at",
-        "title": "Jurist*in",
-        "company": "SOS-Kinderdorf Österreich",
-        "location": "Innsbruck, Wien, Graz",
-        "url": "https://www.karriere.at/jobs/10038193",
-        "salary": "3.700,72 € – 4.395,64 € monatlich",
-        "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "23.11.2026",
-        "snippet": "Rechtliche Beratung von Geschäftsführung und Fachabteilungen, Erstellung und Prüfung von Verträgen sowie Sicherstellung der Compliance. Mehrjährige Berufserfahrung als Jurist*in erforderlich. Umfangreiche Vorteile und Benefits.",
-        "first_seen": "2026-11-05T11:38:58.672591Z",
-        "fingerprint": "0f95f03d68bf73e0a0621c5299d28dd5ea362451ff1b2d935667d511f9f66309"
-      },
-      {
         "id": "karriere_at:7905509",
         "source": "karriere_at",
         "title": "Legal Counsel – Vertragsrecht & Gesellschaftsrecht (w/m/d)",
@@ -628,10 +624,10 @@
         "url": "https://www.karriere.at/jobs/7905509",
         "salary": "ab 36.400 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Deine Aufgaben: Bei uns im Team: Berate Engagement Teams und den Einkauf zu vertragsrechtlichen Fragestellungen, insbesondere zu Haftung, Gewährleistung, Schadenersatz, Vertragsstrafen und Allgemeinen Geschäftsbedingungen...",
         "first_seen": "2026-11-05T11:38:58.672591Z",
-        "fingerprint": "e1d0ca54db0360ac3605f4156df57aff89aa24ce2ea09d33a4a46356ba602142"
+        "fingerprint": "f02c136f855bc41135b3319accc38437ac5384b97e2f23b00fd35c58d4b67683"
       },
       {
         "id": "karriere_at:7905098",
@@ -642,10 +638,10 @@
         "url": "https://www.karriere.at/jobs/7905098",
         "salary": "ab 80.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Du übernimmst die fachliche, personelle und wirtschaftliche Führung des Fachbereichs Recht und entwickelst diesen gemeinsam mit deinem Team der Jurist＊innen strategisch und operativ weiter...",
         "first_seen": "2026-11-04T17:57:16.087215Z",
-        "fingerprint": "f5e22d3117e079509ee24d15a866c11d8414183c3bec42b4a4178bfab6b98fd8"
+        "fingerprint": "d5898415a5a4aae0c6c898618ca1ecd1f20ba0ea3347def6b278ed52ce803efb"
       },
       {
         "id": "karriere_at:7918808",
@@ -684,10 +680,10 @@
         "url": "https://www.karriere.at/jobs/7895941",
         "salary": "ab 61.578 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Ihre Aufgaben: Als eine der zentralen Ansprechpersonen für rechtliche Belange beraten Sie das Unternehmen in unterschiedlichsten juristischen Fragestellungen. Die Beratung in zivil-, bau- und liegenschaftsrechtlichen...",
         "first_seen": "2026-10-16T09:56:30.668073Z",
-        "fingerprint": "3d6f5cd81d29bcb748676329305f63332e8817a8c311b99ac7229c83a541ec95"
+        "fingerprint": "82636aa9467f0eb8f2ab6b4daceddebc6d901837c421ae6461ed36a973252b00"
       },
       {
         "id": "karriere_at:7919768",
@@ -698,10 +694,10 @@
         "url": "https://www.karriere.at/jobs/7919768",
         "salary": "ab 50.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Dich erwartet ein vielfältiger juristischer Tätigkeitsbereich mit Fokus auf Software- und IT-Recht, Du bist für die Erstellung, Prüfung und Verhandlung von Verträgen verantwortlich...",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "417dc6ed6d90ded0c71ef944f85cd4425eccd67fadcb3dba33f22ee76146b4ec"
+        "fingerprint": "39ebcdafc6aa9ac09741a3bbb742298a3fdd463ea12055eec206062ba02e6306"
       },
       {
         "id": "karriere_at:7918805",
@@ -880,10 +876,10 @@
         "url": "https://www.karriere.at/jobs/7906157",
         "salary": "ab 45.500 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Ihre Aufgaben: Mitarbeit bei nationalen und internationalen M&A, Valuation, Due Diligence bzw. Restrukturierungs Projekten unserer Kunden im Deals & Strategy, Mitwirkung bei strategischen (Portfolio-)Überlegungen...",
         "first_seen": "2026-11-06T14:57:37.257744Z",
-        "fingerprint": "6af7de028fbea2c37232101279e74d1ef11247705a40acbaae9582e35b72ebb7"
+        "fingerprint": "49033e4e86026f8cdc3c52c3afa4604ba045bd0a06134538e38950d4e39a95dd"
       },
       {
         "id": "karriere_at:7871059",
@@ -922,10 +918,10 @@
         "url": "https://www.karriere.at/jobs/7917824",
         "salary": "ab 38.500 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 3 Tagen veröffentlicht",
+        "published_at": "vor 4 Tagen veröffentlicht",
         "snippet": "AML/AFC Compliance Specialist (w/m/d) Wien | Vollzeit | ab sofort | EY Law Team & Umfeld Das 24-köpfige New Technologies Team rund um Martin Hanzl berät nationale und internationale...",
         "first_seen": "2026-12-02T03:49:58.728871Z",
-        "fingerprint": "0aed46a92221946aaec4927d53541c6ebe732f8f81830d5fb3a705c59d736f86"
+        "fingerprint": "d19bc6ad26998b538829187a0aa429ddbc59e630236b8e1413d7d1ba415d75bb"
       },
       {
         "id": "karriere_at:7892941",
