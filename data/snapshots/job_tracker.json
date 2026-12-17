@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-17T00:53:24.877120Z",
+  "timestamp": "2026-12-17T07:09:44.910274Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
-        "last_success": "2026-12-17T00:53:24.877120Z",
+        "last_success": "2026-12-17T07:09:44.910274Z",
         "last_error": null,
         "count": 10
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-17T00:53:24.877120Z",
+        "last_success": "2026-12-17T07:09:44.910274Z",
         "last_error": null,
         "count": 1
       },
       "uniqa": {
         "label": "UNIQA",
         "last_success": "2026-12-17T00:53:24.877120Z",
-        "last_error": null,
+        "last_error": "UNIQA RSS error: URL error: timed out",
         "count": 4
       },
       "lawfinder": {
@@ -35,13 +35,13 @@
       },
       "karriere_at": {
         "label": "karriere.at",
-        "last_success": "2026-12-17T00:53:24.877120Z",
+        "last_success": "2026-12-17T07:09:44.910274Z",
         "last_error": null,
         "count": 58
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-17T00:53:24.877120Z",
+        "last_success": "2026-12-17T07:09:44.910274Z",
         "last_error": null,
         "count": 34
       }
@@ -429,20 +429,6 @@
         "fingerprint": "54a5e0c53237c9e5a88159090ba5f42e09ebd2a725a708bcd29dc982f538a626"
       },
       {
-        "id": "karriere_at:10038412",
-        "source": "karriere_at",
-        "title": "Jurist:in mit Schwerpunkt öffentliches Recht / Energierecht (m/w/d)",
-        "company": "E-Control",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10038412",
-        "salary": "ab 60.000 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
-        "snippet": "Bearbeitung von Themen des öffentlichen Rechts, insbesondere Energierecht. Direkter Kontakt mit Marktteilnehmern, Verfahrensführung und Erstellung von Schriftsätzen. Mindestens dreijährige Berufserfahrung im öffentlichen Recht erforderlich. Unterstützung bei fachlicher und persönlicher Weiterentwicklung.",
-        "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "c3b6927bddc5b0044f767df0cde19ccf3bd0fc6ca1b5ea4e7ac22784ec70cf7d"
-      },
-      {
         "id": "karriere_at:10038424",
         "source": "karriere_at",
         "title": "Jurist:in mit Schwerpunkt öffentliches Recht, Energie- und Zivilrecht (m/w/d)",
@@ -455,6 +441,20 @@
         "snippet": "Bearbeitung von Themen im Energierecht, Konsumentenschutz und Vertragsrecht. Verfahrensführung und Erstellung von Schriftsätzen. Abgeschlossenes Studium der Rechtswissenschaften mit mindestens 3 Jahren Berufserfahrung. Fließende Englischkenntnisse. Weiterentwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
         "fingerprint": "ad78b6d1157d72049958eeda025c518b3269fb9603d94152642e659b6ca82fb8"
+      },
+      {
+        "id": "karriere_at:10038412",
+        "source": "karriere_at",
+        "title": "Jurist:in mit Schwerpunkt öffentliches Recht / Energierecht (m/w/d)",
+        "company": "E-Control",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10038412",
+        "salary": "ab 60.000 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Gestern veröffentlicht",
+        "snippet": "Bearbeitung von Themen des öffentlichen Rechts, insbesondere Energierecht. Direkter Kontakt mit Marktteilnehmern, Verfahrensführung und Erstellung von Schriftsätzen. Mindestens dreijährige Berufserfahrung im öffentlichen Recht erforderlich. Unterstützung bei fachlicher und persönlicher Weiterentwicklung.",
+        "first_seen": "2026-11-09T10:26:39.142279Z",
+        "fingerprint": "c3b6927bddc5b0044f767df0cde19ccf3bd0fc6ca1b5ea4e7ac22784ec70cf7d"
       },
       {
         "id": "karriere_at:10039040",
@@ -483,6 +483,20 @@
         "snippet": "Selbstständige Unterstützung von Jurist:innen bei Zivilverfahren, Aktenverwaltung in ADVOKAT, Fristenmanagement. Abgeschlossene Lehre zur:m Rechtskanzleiassistent:in oder Matura, Erfahrung mit WebERV und ADVOKAT. Hervorragende Weiterbildungsmöglichkeiten.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
         "fingerprint": "50ba66bec9a007b187644e27f8989d086f210b4df3590a12f86844f721f99dfa"
+      },
+      {
+        "id": "karriere_at:10036699",
+        "source": "karriere_at",
+        "title": "Jurist*in (m/w/d) mit Schwerpunkt Wirtschaftsrecht & Datenschutz",
+        "company": "Wien Holding GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10036699",
+        "salary": "ab 3.599,53 € monatlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Juristische Beratung, Vertragsgestaltung und Datenschutzrechtliche Fragestellungen. Mindestens 3-5 Jahre Berufserfahrung im Wirtschaftsrecht und Datenschutz. Vertiefung juristischen und wirtschaftlichen Wissens.",
+        "first_seen": "2026-10-21T10:19:21.070128Z",
+        "fingerprint": "f4b3efb3c4f78a6163960d53d68b8f5f38829bf96423d6307a5a88509e4bfc74"
       },
       {
         "id": "karriere_at:10040987",
@@ -597,20 +611,6 @@
         "fingerprint": "3077ca68466fef757b909a04fb50b85bda4739a695ab961d13c153b6f12e0d8e"
       },
       {
-        "id": "karriere_at:10036699",
-        "source": "karriere_at",
-        "title": "Jurist*in (m/w/d) mit Schwerpunkt Wirtschaftsrecht & Datenschutz",
-        "company": "Wien Holding GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10036699",
-        "salary": "ab 3.599,53 € monatlich",
-        "employment_type": "Vollzeit",
-        "published_at": "8.12.2026",
-        "snippet": "Juristische Beratung, Vertragsgestaltung und Datenschutzrechtliche Fragestellungen. Mindestens 3-5 Jahre Berufserfahrung im Wirtschaftsrecht und Datenschutz. Vertiefung juristischen und wirtschaftlichen Wissens.",
-        "first_seen": "2026-10-21T10:19:21.070128Z",
-        "fingerprint": "8efde5aa9e17248f8ea3443625b62f11d60f7aac41304001488d23efcec0e1dc"
-      },
-      {
         "id": "karriere_at:10040981",
         "source": "karriere_at",
         "title": "Account & Innovation Manager:in (m/w/d)– Kundenberatung & Vertrieb im Legal Tech",
@@ -633,10 +633,10 @@
         "url": "https://www.karriere.at/jobs/7905509",
         "salary": "ab 36.400 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
+        "published_at": "vor 3 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Bei uns im Team: Berate Engagement Teams und den Einkauf zu vertragsrechtlichen Fragestellungen, insbesondere zu Haftung, Gewährleistung, Schadenersatz, Vertragsstrafen und Allgemeinen Geschäftsbedingungen...",
         "first_seen": "2026-11-05T11:38:58.672591Z",
-        "fingerprint": "07d01c1c409b8d69f74e435bd873055276b4ef37d548ab39903a2169ce03de72"
+        "fingerprint": "744c3d630995a3c3224ec3e54cd8825db1af8ca0574531b38d7156ddec17f808"
       },
       {
         "id": "karriere_at:7918808",
@@ -647,10 +647,10 @@
         "url": "https://www.karriere.at/jobs/7918808",
         "salary": "ab 45.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Ihre Aufgaben: Selbständige Vorbereitung von Korrespondenz, Briefen, Aktenvermerken, Schriftsätzen, Eingaben in Deutsch und Englisch, fachgerechte Beratung in Rechtsangelegenheiten für die AGRANA...",
         "first_seen": "2026-12-03T03:18:05.490151Z",
-        "fingerprint": "11d46715cde4e7e3a500f24fe0a8f6a47e7fbe4ed35f1f83b7235c350aaf2a1e"
+        "fingerprint": "0c1e42ebeb0de49fa353d0e3f2535f6781a049307e07a342ab8bfd0048574232"
       },
       {
         "id": "karriere_at:7905098",
@@ -661,10 +661,10 @@
         "url": "https://www.karriere.at/jobs/7905098",
         "salary": "ab 80.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Du übernimmst die fachliche, personelle und wirtschaftliche Führung des Fachbereichs Recht und entwickelst diesen gemeinsam mit deinem Team der Jurist＊innen strategisch und operativ weiter...",
         "first_seen": "2026-11-04T17:57:16.087215Z",
-        "fingerprint": "235c61577a920f484da5dc9f834ceb2639974c158ec57493fa8e837f771f6431"
+        "fingerprint": "7a7af1ebc48218ee6cef61494001bca77a4c8eac3a5753cfd7ef0678b0d6c9fc"
       },
       {
         "id": "karriere_at:7908950",
@@ -675,10 +675,10 @@
         "url": "https://www.karriere.at/jobs/7908950",
         "salary": "ab 70.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Datenschutzexpert:in Legal & Compliance Als eine der führenden Versicherungen wissen wir, dass wir gemeinsam mehr bewegen können. Bei UNIQA sind wir deshalb die Gemeinschaft...",
         "first_seen": "2026-11-12T10:13:57.172902Z",
-        "fingerprint": "9f724f14fb549a9aa9d6f73f2a54975021bf8ad9c5363687056d9875dafa8c51"
+        "fingerprint": "83fb66befe49bc9b32e910288dadb13356e3f675241bcf1e04765d96c4524286"
       },
       {
         "id": "karriere_at:7922327",
@@ -693,6 +693,34 @@
         "snippet": "Ihre Aufgaben: Die eigenständige Bearbeitung und Beurteilung komplexer rechtlicher Fragestellungen mit Schwerpunkt im Gesellschafts-, Banken- und Vertragsrecht liegt in Ihrer Verantwortung. Sie übernehmen...",
         "first_seen": "2026-12-09T19:28:45.829965Z",
         "fingerprint": "ac661034291edf36ea7083c13600d6aa5697c9f8fd59e223db2d481f043718f6"
+      },
+      {
+        "id": "karriere_at:7878967",
+        "source": "karriere_at",
+        "title": "Senior Inhouse Jurist (m/w/d)",
+        "company": "Österreichische Glasfaser-Infrastrukturgesellschaft",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/7878967",
+        "salary": "ab 70.000 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Wir sind die Österreichische Glasfaser-Infrastrukturgesellschaft (öGIG). Wir versorgen als Teil der Allianz-Gruppe Regionen in ganz Österreich mit Glasfaser-Infrastruktur...",
+        "first_seen": "2026-09-21T07:10:44.304728Z",
+        "fingerprint": "95267763f217b6541642609723f883f18ed2275bac6221234de42b228ba7a742"
+      },
+      {
+        "id": "karriere_at:7868509",
+        "source": "karriere_at",
+        "title": "Rechtsanwält:in oder Rechtsanwaltsanwärter:in für Banken- und Finanzrecht",
+        "company": "KPMG Österreich",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/7868509",
+        "salary": "ab 3.500 € monatlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Ihre Aufgaben: Direkter Mandantenkontakt, spannende Projekte und ein Team, das Zusammenarbeit, Eigenverantwortung und Weiterentwicklung großschreibt. Zur Verstärkung unseres Teams suchen wir ab...",
+        "first_seen": "2026-09-01T10:17:24.367617Z",
+        "fingerprint": "a956f8fcc8949475a7aba62db5b21826bf8c7c0d763d6fede5515df4ff41257e"
       },
       {
         "id": "karriere_at:7891123",
@@ -759,10 +787,10 @@
         "url": "https://www.karriere.at/jobs/7859012",
         "salary": "ab 60.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 3 Tagen veröffentlicht",
+        "published_at": "vor 4 Tagen veröffentlicht",
         "snippet": "Jurist:in Spezialgebiet: Insolvenz/Verwertung oder Betreibung, Linz, Salzburg oder Wien, Vollzeit, ab sofort ÜBER UNS Als stärkste Regionalbank Österreichs setzt die...",
         "first_seen": "2026-10-13T16:24:15.690471Z",
-        "fingerprint": "635f7bf6e8b16008763b2e0b5cd0e8432114fdd0a33e62a8bec48460f1f67203"
+        "fingerprint": "857a47250caafda5453c6280efe25ef390670e6028fc6a2696cfc95faa0d8a9f"
       },
       {
         "id": "karriere_at:7895941",
@@ -773,10 +801,10 @@
         "url": "https://www.karriere.at/jobs/7895941",
         "salary": "ab 61.578 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Ihre Aufgaben: Als eine der zentralen Ansprechpersonen für rechtliche Belange beraten Sie das Unternehmen in unterschiedlichsten juristischen Fragestellungen. Die Beratung in zivil-, bau- und liegenschaftsrechtlichen...",
         "first_seen": "2026-10-16T09:56:30.668073Z",
-        "fingerprint": "924778384526f566d6c37d38ef95bd0bd4250bc25cea7c519a7468df57a09262"
+        "fingerprint": "51502591e9b5a6f724619fd6cd51dd2bddb1065942f7836b155687a9a69acbcd"
       },
       {
         "id": "karriere_at:7919768",
@@ -787,10 +815,10 @@
         "url": "https://www.karriere.at/jobs/7919768",
         "salary": "ab 50.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Dich erwartet ein vielfältiger juristischer Tätigkeitsbereich mit Fokus auf Software- und IT-Recht, Du bist für die Erstellung, Prüfung und Verhandlung von Verträgen verantwortlich...",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "0b80a5adc712248b6b6c53d0c57be350f358b8710ca90ef58ed1acb521b7823a"
+        "fingerprint": "e6fe905b74dabf39a4331dbcab568a5ce5f8fa5bc754198ba7d4224d566e6ca7"
       },
       {
         "id": "karriere_at:7918805",
@@ -801,10 +829,10 @@
         "url": "https://www.karriere.at/jobs/7918805",
         "salary": "ab 3.800 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Make your way to the top. Rechtsanwaltsanwärter IP & TMT (m/w/d) Location: Wien Position: Vollzeit, ab sofort Compensation: EUR 3.800,- brutto (All-in-Gehalt) Apply Now! Wir suchen...",
         "first_seen": "2026-12-03T03:18:05.490151Z",
-        "fingerprint": "d6501df4062faa528d74daab989459c1c9fce508e446feb7a302b5ff3147331e"
+        "fingerprint": "591d2a29c75f611fdf8199f65967b456d553a3d714f7b3cfcc98ba67333d2f7f"
       },
       {
         "id": "karriere_at:7917923",
@@ -815,10 +843,10 @@
         "url": "https://www.karriere.at/jobs/7917923",
         "salary": "ab 3.800 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Make your way to the top. Rechtsanwaltsanwärter Banking & Finance (m/w/d) Location: Wien Position: Vollzeit, ab sofort Compensation: EUR 3.800,- brutto (All-in-Gehalt) Apply Now...",
         "first_seen": "2026-12-02T03:49:58.728871Z",
-        "fingerprint": "445ec8a0092279efa0737f6f07b26e29abff66c96c0ae1611ce36b91f57dbb73"
+        "fingerprint": "1c733a2f2caad022c8d8506ed0b85265908dad74fa238d32b75f8111da37c64c"
       },
       {
         "id": "karriere_at:7913207",
@@ -829,10 +857,10 @@
         "url": "https://www.karriere.at/jobs/7913207",
         "salary": "ab 82.069,12 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Ihr Aufgabengebiet: Unterstützung und Beratung von Staatsanwältinnen:Staatsanwälten bei ihrer Ermittlungstätigkeit, Durchsicht, Analyse und Bewertung von Berichten der Finanzstrafbehörde und finanzstrafrechtlichen...",
         "first_seen": "2026-11-20T16:04:02.739346Z",
-        "fingerprint": "6ca489ee7f0661e4f2fa88ce65baae8d87cfd9be4fe4f92d54eabde7aa54325b"
+        "fingerprint": "4a91ac7299a9f1d69801a6f3aaa4a2f0af6a750e7481268d4c2ab1ff0650de2a"
       },
       {
         "id": "karriere_at:7922438",
@@ -877,20 +905,6 @@
         "fingerprint": "102d042a9989f8c5ff746598210bb22cf552409b936ff74d08698038a06236ec"
       },
       {
-        "id": "karriere_at:7868509",
-        "source": "karriere_at",
-        "title": "Rechtsanwält:in oder Rechtsanwaltsanwärter:in für Banken- und Finanzrecht",
-        "company": "KPMG Österreich",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7868509",
-        "salary": "ab 3.500 € monatlich",
-        "employment_type": "Vollzeit",
-        "published_at": "8.12.2026",
-        "snippet": "Ihre Aufgaben: Direkter Mandantenkontakt, spannende Projekte und ein Team, das Zusammenarbeit, Eigenverantwortung und Weiterentwicklung großschreibt. Zur Verstärkung unseres Teams suchen wir ab...",
-        "first_seen": "2026-09-01T10:17:24.367617Z",
-        "fingerprint": "162635bdfcde2c506a2d54b1266c589b6c11c2703cbe9c59c31ef55c143114d6"
-      },
-      {
         "id": "karriere_at:7875511",
         "source": "karriere_at",
         "title": "Jurist:in / EU-Expert:in (w/m/d) in der Sektion VII Digitalisierung und E-Government",
@@ -905,18 +919,60 @@
         "fingerprint": "82d3aaf5f64f983f0a970aacee263949c04fb36320f7aa1044ed8008235f37ba"
       },
       {
-        "id": "karriere_at:7878967",
+        "id": "karriere_at:7892911",
         "source": "karriere_at",
-        "title": "Senior Inhouse Jurist (m/w/d)",
-        "company": "Österreichische Glasfaser-Infrastrukturgesellschaft",
+        "title": "Manager:in Tax - Fokus Energie- & Umweltsteuern (m/w/d)",
+        "company": "BDO Austria GmbH Wirtschaftsprüfungs- und Steuerberatungsgesellschaft",
         "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7878967",
-        "salary": "ab 70.000 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "7.12.2026",
-        "snippet": "Wir sind die Österreichische Glasfaser-Infrastrukturgesellschaft (öGIG). Wir versorgen als Teil der Allianz-Gruppe Regionen in ganz Österreich mit Glasfaser-Infrastruktur...",
-        "first_seen": "2026-09-21T07:10:44.304728Z",
-        "fingerprint": "2b88880a7456a6263b5cf7e01ea958b19f19e9cf757c327cebc0261ddb4b5bb4"
+        "url": "https://www.karriere.at/jobs/7892911",
+        "salary": "ab 5.400 € monatlich",
+        "employment_type": "Vollzeit, Teilzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Manager:in Tax, Fokus Energie- & Umweltsteuern (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Laufende betriebswirtschaftliche und...",
+        "first_seen": "2026-10-12T09:42:46.046073Z",
+        "fingerprint": "d459b32e8099047c4b0d468af8e55b247f7e4f42023ae9c4d884a5358b5269fe"
+      },
+      {
+        "id": "karriere_at:7860775",
+        "source": "karriere_at",
+        "title": "Tax Advisor | Steuerberater:in",
+        "company": "EY Österreich",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/7860775",
+        "salary": "ab 74.200 € jährlich",
+        "employment_type": "Vollzeit, Teilzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Deine Aufgaben: Verantwortlichkeiten, Mitarbeit an innovativen Beratungsprojekten mit Übernahme von Verantwortung sowie aktivem Beitrag zum Wissensaustausch und Knowledge-Management innerhalb des Teams,...",
+        "first_seen": "2026-08-17T07:12:25.718640Z",
+        "fingerprint": "0361aa2b71fc17f0d37e7cd0cce7998430c8bcf1ff5929e6865df7f5d71c76de"
+      },
+      {
+        "id": "karriere_at:7892914",
+        "source": "karriere_at",
+        "title": "Manager:in Tax/ Steuerberater:in - Team Financial Services (m/w/d)",
+        "company": "BDO Austria GmbH Wirtschaftsprüfungs- und Steuerberatungsgesellschaft",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/7892914",
+        "salary": "ab 5.400 € monatlich",
+        "employment_type": "Vollzeit, Teilzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Manager:in Tax/ Steuerberater:in, Team Financial Services (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Fundierte Beratung von nationalen...",
+        "first_seen": "2026-10-12T09:42:46.046073Z",
+        "fingerprint": "47e9967e02f8c779011d014cff2edf3d74d71d342ee0847e634dfe19121b11a8"
+      },
+      {
+        "id": "karriere_at:7848584",
+        "source": "karriere_at",
+        "title": "Berufsanwärter Fokus Gesundheitswesen (m/w/d)",
+        "company": "Ecovis Austria Wirtschaftsprüfungs- und Steuerberatungsgesellschaft m.b.H.",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/7848584",
+        "salary": "ab 3.100 € monatlich",
+        "employment_type": "Vollzeit, Teilzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Deine Aufgaben: Du übernimmst die eigenständige Betreuung von Klienten vorwiegend aus dem Gesundheitsbereich. Du bist u.a. zuständig für die Betreuung von großen Gruppenpraxen und Primärversorgungszentren...",
+        "first_seen": "2026-09-21T14:21:06.617925Z",
+        "fingerprint": "52001608f2dd206548fcf6ab53e3d5efcd1ede062638181a55fc9a461dfd00bb"
       },
       {
         "id": "karriere_at:7860784",
@@ -969,10 +1025,10 @@
         "url": "https://www.karriere.at/jobs/7860781",
         "salary": "ab 74.200 € jährlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 1 Tagen veröffentlicht",
+        "published_at": "vor 2 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Verantwortlichkeiten, Beratung zu grenzübergreifenden Steuerfragen mit Fokus auf Doppelbesteuerungsabkommen, Quellensteuerentlastungen und internationale Steuerplanung, Strukturierung von...",
         "first_seen": "2026-08-17T07:12:25.718640Z",
-        "fingerprint": "0f2f2c5bc163765650dbce0c425f7f41b4db51ad928d4d8d0d60864704c327ae"
+        "fingerprint": "386cea6a6c8038d98b0b782607f38a5ca4a46cbe5358923a50832fa6fdc7d269"
       },
       {
         "id": "karriere_at:7906157",
@@ -983,10 +1039,10 @@
         "url": "https://www.karriere.at/jobs/7906157",
         "salary": "ab 45.500 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
+        "published_at": "vor 3 Tagen veröffentlicht",
         "snippet": "Ihre Aufgaben: Mitarbeit bei nationalen und internationalen M&A, Valuation, Due Diligence bzw. Restrukturierungs Projekten unserer Kunden im Deals & Strategy, Mitwirkung bei strategischen (Portfolio-)Überlegungen...",
         "first_seen": "2026-11-06T14:57:37.257744Z",
-        "fingerprint": "47edd0aecdf45022944a95f321c6034f4059f87c164de173ed4ba31867cfbd99"
+        "fingerprint": "d3a1f769cf9e62bd800cbadf16f0094fcf6cc45afb413838ac85597c3a83173c"
       },
       {
         "id": "karriere_at:7917824",
@@ -997,10 +1053,10 @@
         "url": "https://www.karriere.at/jobs/7917824",
         "salary": "ab 38.500 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "AML/AFC Compliance Specialist (w/m/d) Wien | Vollzeit | ab sofort | EY Law Team & Umfeld Das 24-köpfige New Technologies Team rund um Martin Hanzl berät nationale und internationale...",
         "first_seen": "2026-12-02T03:49:58.728871Z",
-        "fingerprint": "6b625c446fdc218183c9fabb67c54fb1aa8670d618d7dcc0d1f7a74912340533"
+        "fingerprint": "213d7f598af0479ad41d6390d845f05e6e81b11853dbbf886930fe28708330d5"
       },
       {
         "id": "karriere_at:7892908",
@@ -1011,10 +1067,10 @@
         "url": "https://www.karriere.at/jobs/7892908",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Manager:in Reporting Process Implementation Advisory (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Als Projektleiter:in verantwortest...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "f41eb3fb85f04aafec3d42178e414b12d9a6616323b3f4c8d476483ff7cf4b6e"
+        "fingerprint": "45c67de2104c9f401dd0ed4bbd7f4348d68db16bb3e55220ef96c568715954ab"
       },
       {
         "id": "karriere_at:7892902",
@@ -1025,10 +1081,10 @@
         "url": "https://www.karriere.at/jobs/7892902",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Manager:in Combined Audit & Tax (m/w/d) ...mehr über diese Bereiche findest du unter Audit und Tax! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Prüfungsleitung von Jahresabschluss-...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "baa8c9a97a53683b028e980c2b464c7ea8b9a03e2d313759e64a7e203f7d03fb"
+        "fingerprint": "91030c27ceeb25424d55302b10649e743fce1ccf77d24417791cd2b5b5afff15"
       },
       {
         "id": "karriere_at:7892941",
@@ -1039,10 +1095,10 @@
         "url": "https://www.karriere.at/jobs/7892941",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Senior Associate Combined Audit & Tax (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Laufende steuerliche und betriebswirtschaftliche...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "ec9c9b4a5ddfafc95b9e68dc27e004e5aed82f8191bdec9a5db47890cd39f621"
+        "fingerprint": "2f6c9f8113f1f33b1c48b79d02260580390844f325ceb8f889a0693328b877f9"
       },
       {
         "id": "karriere_at:7892917",
@@ -1053,10 +1109,10 @@
         "url": "https://www.karriere.at/jobs/7892917",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Manager:in Tax/ Steuerberater:in (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Fundierte Beratung von nationalen und internationalen...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "5f1b4513bb5ef81262be24af7fa9802781a051ba52b5cfb3b4795c53cc637d13"
+        "fingerprint": "420dd506b4651bf78a5fbe9be8d4dba5473daeee2d25e07845f7b8f49cdaf421"
       },
       {
         "id": "karriere_at:7892860",
@@ -1067,10 +1123,10 @@
         "url": "https://www.karriere.at/jobs/7892860",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "(Senior) Manager:in Tax/ Steuerberater:in, International Tax/ Transfer Pricing (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Beratungstätigkeiten...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "9792576390892a19ceb3a8475f2607a0be4da734a1a36f46928a608f91c05311"
+        "fingerprint": "dddb7d9d4b60535884fa3e51306049ca4399b4769a65ca251880dfdeae69f9fe"
       },
       {
         "id": "karriere_at:7871059",
@@ -1081,10 +1137,10 @@
         "url": "https://www.karriere.at/jobs/7871059",
         "salary": "ab 43.400 € jährlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Verantwortlichkeiten, Begleitung nationaler und internationaler Konzerne bei steuerlichen Fragestellungen mit Schwerpunkt auf Verrechnungspreisen, Entwicklung und Umsetzung von Verrechnungspreislösungen...",
         "first_seen": "2026-11-24T15:45:56.949889Z",
-        "fingerprint": "3e3ec76b99bdca9759fea89742a525c3c3b053cd106fcba808960c8eeda30ccc"
+        "fingerprint": "014fc8b44db7154e72dac4bfc2ed6e1a855e11d5a68ee8c76f0c2def6e0be3f3"
       },
       {
         "id": "karriere_at:7892851",
@@ -1095,10 +1151,10 @@
         "url": "https://www.karriere.at/jobs/7892851",
         "salary": "ab 3.200 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "9.12.2026",
         "snippet": "(Senior) Associate Tax, Konzern- & Umgründungssteuerrecht (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Durchführung juristischer...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "484d0557f385af10538ad7f0648a5914ca0da691fba2245915f30cb5624b4f3a"
+        "fingerprint": "e8a403b449cd70436f6005f6ad3441d8d50696a4e1f0c0e4911e5dd34f32bbf2"
       },
       {
         "id": "karriere_at:7860772",
@@ -1109,10 +1165,10 @@
         "url": "https://www.karriere.at/jobs/7860772",
         "salary": "ab 43.400 € jährlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "9.12.2026",
         "snippet": "Deine Aufgaben: Verantwortlichkeiten, Bearbeitung abwechslungsreicher steuerlicher Fragestellungen in spezialisierten Tax-Teams, etwa in den Bereichen internationales Steuerrecht, Verrechnungspreise, Transaktionen...",
         "first_seen": "2026-08-17T07:12:25.718640Z",
-        "fingerprint": "de1441705c340371fdf884746690dcf5347f612c08cbd03599abdc521cce01a3"
+        "fingerprint": "927809b9367825d48a8259a0225f3fb6a616c19c20ce5767257295cfbdd5966a"
       },
       {
         "id": "karriere_at:7892956",
@@ -1123,10 +1179,10 @@
         "url": "https://www.karriere.at/jobs/7892956",
         "salary": "ab 3.800 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "9.12.2026",
         "snippet": "Senior Associate Tax, Steuerberatung & Bilanzierung (m/w/d) ...mehr über diesen Bereich erfährst du hier GREAT, WENN DICH DIESE AUFGABEN FREUEN: Eigenverantwortliche Tätigkeiten...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "c7dfb5a1d5a1b4c31b58b07bef79584f56dfb07c74b2d1943a4986dfde056df4"
+        "fingerprint": "0d26c48cecde8bbe5fa769a596888270a3e09fcb4b82b5f30d5ca52af06b5a1d"
       },
       {
         "id": "karriere_at:7892848",
@@ -1137,10 +1193,10 @@
         "url": "https://www.karriere.at/jobs/7892848",
         "salary": "ab 3.200 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "9.12.2026",
         "snippet": "(Senior) Associate Tax, Arbeits-, Sozialversicherungs- & Lohnsteuerrecht (m/w/d) Mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Laufende Betreuung...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "01d809bc16de590dff5a5a19993731f5bbdc30e2044ec5036e083fa6d6ccd1f9"
+        "fingerprint": "53b01719ef8f392dc119576f1cd3dc01860fcf7ba9b223699f5c95ca7f96200d"
       },
       {
         "id": "karriere_at:7860778",
@@ -1151,10 +1207,10 @@
         "url": "https://www.karriere.at/jobs/7860778",
         "salary": "ab 74.200 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "9.12.2026",
         "snippet": "Deine Aufgaben: Verantwortlichkeiten, Steuerliche Begleitung nationaler und internationaler Transaktionen von der Analyse potenzieller Risiken über die Strukturierung bis hin zur Umsetzung maßgeschneiderter...",
         "first_seen": "2026-08-17T07:12:25.718640Z",
-        "fingerprint": "3b1feb9d9cc44cb2d1aa424abe3cb930483ccda612b6e31d415170dc11b74bf8"
+        "fingerprint": "05fc16f1133aa5c1828d620bbaf4ad93a4a10db34e921807476baa07d59beb4a"
       },
       {
         "id": "karriere_at:7892935",
@@ -1165,66 +1221,10 @@
         "url": "https://www.karriere.at/jobs/7892935",
         "salary": "ab 3.800 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "9.12.2026",
         "snippet": "Senior Associate Audit (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Planung und Durchführung von Jahres- und Konzernabschlussprüfungen...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "07c0334dc2dc267f2b4a17a9799c0242ee1e2ab8fee61ebd2d9ad0abb9b06e80"
-      },
-      {
-        "id": "karriere_at:7892914",
-        "source": "karriere_at",
-        "title": "Manager:in Tax/ Steuerberater:in - Team Financial Services (m/w/d)",
-        "company": "BDO Austria GmbH Wirtschaftsprüfungs- und Steuerberatungsgesellschaft",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7892914",
-        "salary": "ab 5.400 € monatlich",
-        "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "8.12.2026",
-        "snippet": "Manager:in Tax/ Steuerberater:in, Team Financial Services (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Fundierte Beratung von nationalen...",
-        "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "11084ef2573cbbd0ee4a4843776ff75d8b3ce54be1ee551a5579e20796843bb7"
-      },
-      {
-        "id": "karriere_at:7848584",
-        "source": "karriere_at",
-        "title": "Berufsanwärter Fokus Gesundheitswesen (m/w/d)",
-        "company": "Ecovis Austria Wirtschaftsprüfungs- und Steuerberatungsgesellschaft m.b.H.",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7848584",
-        "salary": "ab 3.100 € monatlich",
-        "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "8.12.2026",
-        "snippet": "Deine Aufgaben: Du übernimmst die eigenständige Betreuung von Klienten vorwiegend aus dem Gesundheitsbereich. Du bist u.a. zuständig für die Betreuung von großen Gruppenpraxen und Primärversorgungszentren...",
-        "first_seen": "2026-09-21T14:21:06.617925Z",
-        "fingerprint": "03bc3ec766f128362b8968b40dc9f7dd3d48711fb1338088f0b0670ee2d0c971"
-      },
-      {
-        "id": "karriere_at:7892911",
-        "source": "karriere_at",
-        "title": "Manager:in Tax - Fokus Energie- & Umweltsteuern (m/w/d)",
-        "company": "BDO Austria GmbH Wirtschaftsprüfungs- und Steuerberatungsgesellschaft",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7892911",
-        "salary": "ab 5.400 € monatlich",
-        "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "7.12.2026",
-        "snippet": "Manager:in Tax, Fokus Energie- & Umweltsteuern (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Laufende betriebswirtschaftliche und...",
-        "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "816f2e7d53bcc7eae19a07141d8e37a7a8603ebc5f01f88c26692509b1ce4b20"
-      },
-      {
-        "id": "karriere_at:7860775",
-        "source": "karriere_at",
-        "title": "Tax Advisor | Steuerberater:in",
-        "company": "EY Österreich",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7860775",
-        "salary": "ab 74.200 € jährlich",
-        "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "7.12.2026",
-        "snippet": "Deine Aufgaben: Verantwortlichkeiten, Mitarbeit an innovativen Beratungsprojekten mit Übernahme von Verantwortung sowie aktivem Beitrag zum Wissensaustausch und Knowledge-Management innerhalb des Teams,...",
-        "first_seen": "2026-08-17T07:12:25.718640Z",
-        "fingerprint": "28c0a5f2a921da14681700e6b3bdb2f5a2ef7bcac9d465ac3d81ac690977bbea"
+        "fingerprint": "b39a35e48f58ee5a2101a73b72e06dcc91fe7c6a48f6a65d8bb07f8126fe697a"
       },
       {
         "id": "stepstone:1020614",
@@ -1332,6 +1332,21 @@
         "fingerprint": "d9612328d45e880e9f2affb416104a2cc712b90c43e1b7adfdc24d21e62c5571"
       },
       {
+        "id": "stepstone:1013777",
+        "source": "stepstone",
+        "title": "Legal & Corporate Affairs Specialist (m/w/d)",
+        "company": "Bio Oil Group",
+        "location": "1030 Wien",
+        "url": "https://www.stepstone.at/stellenangebote--Legal-Corporate-Affairs-Specialist-m-w-d-1030-Wien-Bio-Oil-Group--1013777-inline.html",
+        "salary": null,
+        "employment_type": null,
+        "published_at": "2026-12-04T11:02:02+01:00",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Bio Oil ist eine europaweit tätige Unternehmensgruppe mit klarem Fokus auf die Herstellung von Biodiesel aus Altspeiseöl. Unser Leitgedanke ist es, Abfallstoffe einer sinnvollen energetischen Nutzung zuzuführen: FROM WASTE TO ENERGY. Die Kernkompetenzen der Bio Oil Gruppe umfassen die Produktion un",
+        "first_seen": "2026-11-04T09:58:38.546220Z",
+        "fingerprint": "e5ea1e6461986285babe3b30c6c4a112a3779eb4d876419cb3ad49af11862619"
+      },
+      {
         "id": "stepstone:1020745",
         "source": "stepstone",
         "title": "Rechtsanwalt / Rechtsanwaltsanwärter mit RA-Prüfung (m/w/d) Öffentliches Wirtschaftsrecht",
@@ -1360,21 +1375,6 @@
         "snippet": "lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Unsere Auftraggeberin ist eine führende Wirtschaftskanzlei in Wien, die national und international im Wirtschafts- und Steuerrecht berät. Sie betreut hochkomplexe Mandate, von großen Transaktionen, über",
         "first_seen": "2026-12-15T17:01:05.150545Z",
         "fingerprint": "15c4107d2167bf7208326602a4439a2e43bdf98d66951d56cd569e202e091d3d"
-      },
-      {
-        "id": "stepstone:1013777",
-        "source": "stepstone",
-        "title": "Legal & Corporate Affairs Specialist (m/w/d)",
-        "company": "Bio Oil Group",
-        "location": "1030 Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Legal-Corporate-Affairs-Specialist-m-w-d-1030-Wien-Bio-Oil-Group--1013777-inline.html",
-        "salary": null,
-        "employment_type": null,
-        "published_at": "2026-12-04T11:02:02+01:00",
-        "department": "Schnelle Bewerbung",
-        "snippet": "Bio Oil ist eine europaweit tätige Unternehmensgruppe mit klarem Fokus auf die Herstellung von Biodiesel aus Altspeiseöl. Unser Leitgedanke ist es, Abfallstoffe einer sinnvollen energetischen Nutzung zuzuführen: FROM WASTE TO ENERGY. Die Kernkompetenzen der Bio Oil Gruppe umfassen die Produktion un",
-        "first_seen": "2026-11-04T09:58:38.546220Z",
-        "fingerprint": "e5ea1e6461986285babe3b30c6c4a112a3779eb4d876419cb3ad49af11862619"
       },
       {
         "id": "stepstone:994936",
