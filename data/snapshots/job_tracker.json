@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-19T08:30:38.409435Z",
+  "timestamp": "2026-12-19T14:36:11.456880Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
         "last_success": "2026-12-19T08:30:38.409435Z",
-        "last_error": null,
+        "last_error": "JusJobs fetch error: TimeoutError: The read operation timed out",
         "count": 11
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-19T08:30:38.409435Z",
+        "last_success": "2026-12-19T14:36:11.456880Z",
         "last_error": null,
         "count": 1
       },
       "uniqa": {
         "label": "UNIQA",
-        "last_success": "2026-12-19T08:30:38.409435Z",
+        "last_success": "2026-12-19T14:36:11.456880Z",
         "last_error": null,
         "count": 4
       },
@@ -35,13 +35,13 @@
       },
       "karriere_at": {
         "label": "karriere.at",
-        "last_success": "2026-12-19T08:30:38.409435Z",
+        "last_success": "2026-12-19T14:36:11.456880Z",
         "last_error": null,
         "count": 55
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-19T08:30:38.409435Z",
+        "last_success": "2026-12-19T14:36:11.456880Z",
         "last_error": null,
         "count": 31
       }
@@ -442,18 +442,18 @@
         "fingerprint": "54a5e0c53237c9e5a88159090ba5f42e09ebd2a725a708bcd29dc982f538a626"
       },
       {
-        "id": "karriere_at:10039040",
+        "id": "karriere_at:10032139",
         "source": "karriere_at",
-        "title": "Legal Counsel",
-        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
+        "title": "Rechtsanwaltsanwärter*in (m/w/d) Corporate / M&A",
+        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
         "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10039040",
-        "salary": "ab 50.000 € jährlich",
+        "url": "https://www.karriere.at/jobs/10032139",
+        "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
-        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
-        "first_seen": "2026-11-12T18:25:54.746956Z",
-        "fingerprint": "7035cecc7fcf4b0e8b528e6c1136664a9613e14ccf09a9c1fc51a688d01992da"
+        "published_at": "Gestern veröffentlicht",
+        "snippet": "Rechtsberatung nationaler/internationaler Mandanten, Start-ups, Investoren, Private Clients, Stiftungen, M&A, Corporate Clients. Studium Rechtswissenschaften/Wirtschaftsrecht erforderlich. Ausgezeichnete Englischkenntnisse. Exzellente Entwicklungsmöglichkeiten.",
+        "first_seen": "2026-11-09T10:26:39.142279Z",
+        "fingerprint": "5e6d578fba0732eec2c63bb638091dd14dd2d789f88a022db2426cb19d1847d0"
       },
       {
         "id": "karriere_at:10037165",
@@ -470,18 +470,18 @@
         "fingerprint": "8baee9d723151e8c558ab2d5c8353f7d89ce5d100d236a2a40d608debd028139"
       },
       {
-        "id": "karriere_at:10032139",
+        "id": "karriere_at:10039040",
         "source": "karriere_at",
-        "title": "Rechtsanwaltsanwärter*in (m/w/d) Corporate / M&A",
-        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
+        "title": "Legal Counsel",
+        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
         "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10032139",
-        "salary": "ab 4.000 € monatlich",
+        "url": "https://www.karriere.at/jobs/10039040",
+        "salary": "ab 50.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
-        "snippet": "Rechtsberatung nationaler/internationaler Mandanten, Start-ups, Investoren, Private Clients, Stiftungen, M&A, Corporate Clients. Studium Rechtswissenschaften/Wirtschaftsrecht erforderlich. Ausgezeichnete Englischkenntnisse. Exzellente Entwicklungsmöglichkeiten.",
-        "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "5e6d578fba0732eec2c63bb638091dd14dd2d789f88a022db2426cb19d1847d0"
+        "published_at": "vor 5 Tagen veröffentlicht",
+        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
+        "first_seen": "2026-11-12T18:25:54.746956Z",
+        "fingerprint": "7035cecc7fcf4b0e8b528e6c1136664a9613e14ccf09a9c1fc51a688d01992da"
       },
       {
         "id": "karriere_at:10042375",
@@ -492,10 +492,10 @@
         "url": "https://www.karriere.at/jobs/10042375",
         "salary": "ab 80.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 1 Tagen veröffentlicht",
+        "published_at": "vor 2 Tagen veröffentlicht",
         "snippet": "Sie beraten als Compliance Officer und Datenschutzbeauftragter in Fragen zu Compliance und DSGVO, prüfen Werbematerialien und verhandeln Verträge. Vorausgesetzt werden fundierte Kenntnisse im Bereich Compliance und DSGVO. Sie arbeiten in einem globalen Biotechnologie-Unternehmen mit flachen Hierarchien.",
         "first_seen": "2026-12-17T14:29:10.220388Z",
-        "fingerprint": "9c731a6392648f76d31e79a265ff06a2061b0a6cf09aac040c4b6ce44bf4dd7e"
+        "fingerprint": "64334d0f6a84eaf325474a6c70ebc1253f7541bb81a425e0b5fa1799103d65f1"
       },
       {
         "id": "karriere_at:10039793",
@@ -1258,6 +1258,21 @@
         "fingerprint": "73e892f09961cf4ef8073c844d6dc849adf5de84852e8b7b2646f3c86b3cb207"
       },
       {
+        "id": "stepstone:1013777",
+        "source": "stepstone",
+        "title": "Legal & Corporate Affairs Specialist (m/w/d)",
+        "company": "Bio Oil Group",
+        "location": "1030 Wien",
+        "url": "https://www.stepstone.at/stellenangebote--Legal-Corporate-Affairs-Specialist-m-w-d-1030-Wien-Bio-Oil-Group--1013777-inline.html",
+        "salary": null,
+        "employment_type": null,
+        "published_at": "2026-12-19T11:02:02+01:00",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Bio Oil ist eine europaweit tätige Unternehmensgruppe mit klarem Fokus auf die Herstellung von Biodiesel aus Altspeiseöl. Unser Leitgedanke ist es, Abfallstoffe einer sinnvollen energetischen Nutzung zuzuführen: FROM WASTE TO ENERGY. Die Kernkompetenzen der Bio Oil Gruppe umfassen die Produktion un",
+        "first_seen": "2026-11-04T09:58:38.546220Z",
+        "fingerprint": "eaa2ca2fad55b42626b8a43188ea7ca4ed9bec25195f8fcf170166add0407a2d"
+      },
+      {
         "id": "stepstone:976441",
         "source": "stepstone",
         "title": "Rechtsanwaltsanwärter:in Corporate / M&A (d/f/m)",
@@ -1301,21 +1316,6 @@
         "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
         "first_seen": "2026-11-11T14:07:40.140363Z",
         "fingerprint": "000be367788cc4439f541bd8e032a24c44c17f7fff11ac57c28f9905e954c8b6"
-      },
-      {
-        "id": "stepstone:1013777",
-        "source": "stepstone",
-        "title": "Legal & Corporate Affairs Specialist (m/w/d)",
-        "company": "Bio Oil Group",
-        "location": "1030 Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Legal-Corporate-Affairs-Specialist-m-w-d-1030-Wien-Bio-Oil-Group--1013777-inline.html",
-        "salary": null,
-        "employment_type": null,
-        "published_at": "2026-12-04T11:02:02+01:00",
-        "department": "Schnelle Bewerbung",
-        "snippet": "Bio Oil ist eine europaweit tätige Unternehmensgruppe mit klarem Fokus auf die Herstellung von Biodiesel aus Altspeiseöl. Unser Leitgedanke ist es, Abfallstoffe einer sinnvollen energetischen Nutzung zuzuführen: FROM WASTE TO ENERGY. Die Kernkompetenzen der Bio Oil Gruppe umfassen die Produktion un",
-        "first_seen": "2026-11-04T09:58:38.546220Z",
-        "fingerprint": "e5ea1e6461986285babe3b30c6c4a112a3779eb4d876419cb3ad49af11862619"
       },
       {
         "id": "stepstone:1020745",
@@ -1423,6 +1423,21 @@
         "fingerprint": "79019099a9bdee8049b6d41b0864db08faa54c0e57a34f080113521d896bf5cc"
       },
       {
+        "id": "stepstone:1019343",
+        "source": "stepstone",
+        "title": "Legal Counsel 20-30h (Karenzvertretung)",
+        "company": "Axians ICT Austria GmbH",
+        "location": "Wien",
+        "url": "https://www.stepstone.at/stellenangebote--Legal-Counsel-20-30h-Karenzvertretung-Wien-Axians-ICT-Austria-GmbH--1019343-inline.html",
+        "salary": null,
+        "employment_type": "Home Office",
+        "published_at": "2026-12-19T10:02:02+01:00",
+        "department": "Home Office",
+        "snippet": "Axians ICT Austria GmbH arbeitet in strategischen Partnerschaften in der IT-Dienstleistung mit über 30 Jahren Erfahrung. Mit unseren Business und Service Units unterstützen wir Unternehmen aller Größen und aus allen Branchen dabei ideenreiche IT-Lösungen und Geschäftsmodelle zu realisieren. Somit er",
+        "first_seen": "2026-12-04T13:57:06.246417Z",
+        "fingerprint": "11c16744e69f04bf0a93c20a27abde0bc7d39eabfc4ebdb1b2dc87d569416966"
+      },
+      {
         "id": "stepstone:1015493",
         "source": "stepstone",
         "title": "Anwalt/Anwältin Zivilrecht mit Fokus auf Energierecht (m/w/d)",
@@ -1466,21 +1481,6 @@
         "snippet": "Der Österreichische Gewerkschaftsbund (ÖGB) ist eine überparteiliche Interessenvertretung unselbstständiger Erwerbstätiger mit 1,2 Mio. Mitgliedern. Wir vertreten die Interessen aller Arbeitnehmer:innen gegenüber Arbeitgebern, Staat und Parteien. Dabei arbeiten wir mit aller Kraft dafür, dass alle M",
         "first_seen": "2026-11-07T00:31:49.035784Z",
         "fingerprint": "f7e92b8ef0d8c0d5d75dd68db69841b460b1713f226909272992600db593708d"
-      },
-      {
-        "id": "stepstone:1019343",
-        "source": "stepstone",
-        "title": "Legal Counsel 20-30h (Karenzvertretung)",
-        "company": "Axians ICT Austria GmbH",
-        "location": "Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Legal-Counsel-20-30h-Karenzvertretung-Wien-Axians-ICT-Austria-GmbH--1019343-inline.html",
-        "salary": null,
-        "employment_type": "Home Office",
-        "published_at": "2026-12-04T09:05:34+01:00",
-        "department": "Home Office",
-        "snippet": "Axians ICT Austria GmbH arbeitet in strategischen Partnerschaften in der IT-Dienstleistung mit über 30 Jahren Erfahrung. Mit unseren Business und Service Units unterstützen wir Unternehmen aller Größen und aus allen Branchen dabei ideenreiche IT-Lösungen und Geschäftsmodelle zu realisieren. Somit er",
-        "first_seen": "2026-12-04T13:57:06.246417Z",
-        "fingerprint": "0fdd80fc3df2759d9a8a349761345f52cbc24402196266df8dfffe2ecec816e4"
       },
       {
         "id": "stepstone:1017984",
