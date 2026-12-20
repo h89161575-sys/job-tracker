@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-20T19:59:13.475173Z",
+  "timestamp": "2026-12-20T23:26:14.480450Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
-        "last_success": "2026-12-20T19:59:13.475173Z",
+        "last_success": "2026-12-20T23:26:14.480450Z",
         "last_error": null,
         "count": 11
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-20T19:59:13.475173Z",
+        "last_success": "2026-12-20T23:26:14.480450Z",
         "last_error": null,
         "count": 1
       },
       "uniqa": {
         "label": "UNIQA",
         "last_success": "2026-12-20T19:59:13.475173Z",
-        "last_error": null,
+        "last_error": "UNIQA RSS error: URL error: timed out",
         "count": 4
       },
       "lawfinder": {
@@ -35,13 +35,13 @@
       },
       "karriere_at": {
         "label": "karriere.at",
-        "last_success": "2026-12-20T19:59:13.475173Z",
+        "last_success": "2026-12-20T23:26:14.480450Z",
         "last_error": null,
         "count": 55
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-20T19:59:13.475173Z",
+        "last_success": "2026-12-20T23:26:14.480450Z",
         "last_error": null,
         "count": 31
       }
@@ -442,34 +442,6 @@
         "fingerprint": "54a5e0c53237c9e5a88159090ba5f42e09ebd2a725a708bcd29dc982f538a626"
       },
       {
-        "id": "karriere_at:10037165",
-        "source": "karriere_at",
-        "title": "Senior Rechtsanwaltsanwärter*in (m/w/d) - Arbeitsrecht",
-        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10037165",
-        "salary": "ab 5.000 € monatlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
-        "snippet": "Arbeitsrechtliche Prozessführung, Vorbereitung von Verträgen und Begleitung von Umstrukturierungen. Mindestens zwei Jahre Erfahrung im Arbeitsrecht und ausgezeichnete Englischkenntnisse sind erforderlich. Bietet exzellente Entwicklungsmöglichkeiten.",
-        "first_seen": "2026-11-27T21:07:53.829579Z",
-        "fingerprint": "1f5dfa047befb05f213a19a2fb54a5200b85d560d293b1c585e71da96bd09ef7"
-      },
-      {
-        "id": "karriere_at:10039040",
-        "source": "karriere_at",
-        "title": "Legal Counsel",
-        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10039040",
-        "salary": "ab 50.000 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
-        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
-        "first_seen": "2026-11-12T18:25:54.746956Z",
-        "fingerprint": "daaa59b09132368d16416109fd6546123f1d78074ea70ac56be8397540358b8f"
-      },
-      {
         "id": "karriere_at:10039793",
         "source": "karriere_at",
         "title": "Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in",
@@ -478,10 +450,10 @@
         "url": "https://www.karriere.at/jobs/10039793",
         "salary": "ab 2.500 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Selbstständige Unterstützung von Jurist:innen bei Zivilverfahren, Aktenverwaltung in ADVOKAT, Fristenmanagement. Abgeschlossene Lehre zur:m Rechtskanzleiassistent:in oder Matura, Erfahrung mit WebERV und ADVOKAT. Hervorragende Weiterbildungsmöglichkeiten.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "4a3898795a9d8eb00ebc93a2b499e539bae4de5aa64774b1d70bab3dc0289794"
+        "fingerprint": "0a843e86f2146cb9fa48fca5bf1d8f0534b8222a025151695e9c6b27343f0300"
       },
       {
         "id": "karriere_at:10042375",
@@ -498,6 +470,20 @@
         "fingerprint": "61a068af59bd16875a60530ecdfbaeb5d5b1c8b4bf20dbbc8c32a3849db646d9"
       },
       {
+        "id": "karriere_at:10039040",
+        "source": "karriere_at",
+        "title": "Legal Counsel",
+        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10039040",
+        "salary": "ab 50.000 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "vor 7 Tagen veröffentlicht",
+        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
+        "first_seen": "2026-11-12T18:25:54.746956Z",
+        "fingerprint": "ddc7ff39c64fa205c93f22586ba67cad6586d8071fd74f18dec58eedd08458d9"
+      },
+      {
         "id": "karriere_at:10040612",
         "source": "karriere_at",
         "title": "Rechtsanwaltsanwärter:in im Bereich Corporate und M&A (m/w/d)",
@@ -506,10 +492,10 @@
         "url": "https://www.karriere.at/jobs/10040612",
         "salary": "4.000 € – 5.200 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Juristische Betreuung nationaler und internationaler M&A-Transaktionen. Mindestens zwei Jahre Berufserfahrung als Rechtsanwaltsanwärter:in in einer Rechtsanwaltskanzlei, idealerweise in Corporate/M&A. Sehr gute Englischkenntnisse.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "bcd4accf2854b671d6f3045a2a0704c7080a392a7b02e414a2c982401e3e4404"
+        "fingerprint": "b756a334d86ccfa92bb482bf2541ef5150964974b67f59b5b9805049f701932b"
       },
       {
         "id": "karriere_at:10039075",
@@ -520,10 +506,10 @@
         "url": "https://www.karriere.at/jobs/10039075",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Beratung nationaler/internationaler Unternehmen im Arbeitsrecht, Prozessführung, M&A, Umstrukturierungen. KI-Tools im Mandatsgeschäft. Abgeschlossene Gerichtspraxis. Weiterbildungsmöglichkeiten.",
         "first_seen": "2026-11-13T12:34:22.715739Z",
-        "fingerprint": "14efc94aaa28ffb02a16833bd7e97aed712872fa41f3c1533b5c6dfee993d365"
+        "fingerprint": "5ecee6dea0d1b47f6a60919bb7ed7647ac53fffaa229e7bc894b3408c1e39f59"
       },
       {
         "id": "karriere_at:10032139",
@@ -534,10 +520,10 @@
         "url": "https://www.karriere.at/jobs/10032139",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
+        "published_at": "vor 3 Tagen veröffentlicht",
         "snippet": "Rechtsberatung nationaler/internationaler Mandanten, Start-ups, Investoren, Private Clients, Stiftungen, M&A, Corporate Clients. Studium Rechtswissenschaften/Wirtschaftsrecht erforderlich. Ausgezeichnete Englischkenntnisse. Exzellente Entwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "4dfe1f598a35e5588f57d22f4886f258e3cbbb9effe0ba12f8ffb30cfcec7e13"
+        "fingerprint": "f4a6899ea78b47a84d9fa5d81053d9bd8a5d998db4119cc8ae6b81596f475e24"
       },
       {
         "id": "karriere_at:10040987",
@@ -548,10 +534,10 @@
         "url": "https://www.karriere.at/jobs/10040987",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Bearbeitung zivilrechtlicher und gesellschaftsrechtlicher Sachverhalte, Aufbereitung von Rechtsgutachten. Abgeschlossenes Studium der Rechtswissenschaften oder Wirtschaftsrecht ist Voraussetzung. Ausgezeichnete Englischkenntnisse sind erforderlich. Bietet Mitarbeit an internationalen Projekten.",
         "first_seen": "2026-12-03T03:18:05.490151Z",
-        "fingerprint": "4e1238dc0eebbaad9ef0e04f6d51c9dc21fc8de024aacca0c0bc1d1a9a3adb15"
+        "fingerprint": "6c6b9c11a6ec862849c4d26cd9343a56f9287589704a2f21cde881e6aefb747d"
       },
       {
         "id": "karriere_at:10038424",
@@ -562,10 +548,10 @@
         "url": "https://www.karriere.at/jobs/10038424",
         "salary": "ab 60.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Bearbeitung von Themen im Energierecht, Konsumentenschutz und Vertragsrecht. Verfahrensführung und Erstellung von Schriftsätzen. Abgeschlossenes Studium der Rechtswissenschaften mit mindestens 3 Jahren Berufserfahrung. Fließende Englischkenntnisse. Weiterentwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "2ad55e2ed068cbc0b728bb244559071320218db36bf0cb31c89c4f3d2725825d"
+        "fingerprint": "81def41ed857c6b6c64b7e08707563f89c43d06f6a5e0358c512b08a1d86fe79"
       },
       {
         "id": "karriere_at:10037352",
@@ -576,10 +562,24 @@
         "url": "https://www.karriere.at/jobs/10037352",
         "salary": "ab 50.400 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Eigenständige Bearbeitung von Schadenfällen, Prüfung von Versicherungsbedingungen und Kommunikation mit Beteiligten. Abgeschlossene Ausbildung im Versicherungsbereich oder Studium der Rechtswissenschaften erforderlich. Einsatz und Weiterentwicklung versicherungsfachlicher Kenntnisse.",
         "first_seen": "2026-10-28T14:28:22.685663Z",
-        "fingerprint": "16f3d789f8aae071dbc6a29888f2d093ea5348de32db8696648254250367ab3f"
+        "fingerprint": "296c83e4089e5ace13a443cbac2cfe2e7afe4f824905c02533593870978fca07"
+      },
+      {
+        "id": "karriere_at:10037165",
+        "source": "karriere_at",
+        "title": "Senior Rechtsanwaltsanwärter*in (m/w/d) - Arbeitsrecht",
+        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10037165",
+        "salary": "ab 5.000 € monatlich",
+        "employment_type": "Vollzeit",
+        "published_at": "vor 7 Tagen veröffentlicht",
+        "snippet": "Arbeitsrechtliche Prozessführung, Vorbereitung von Verträgen und Begleitung von Umstrukturierungen. Mindestens zwei Jahre Erfahrung im Arbeitsrecht und ausgezeichnete Englischkenntnisse sind erforderlich. Bietet exzellente Entwicklungsmöglichkeiten.",
+        "first_seen": "2026-11-27T21:07:53.829579Z",
+        "fingerprint": "eb57dceb70aa7f28f773d6a1dbfb4e1518e0bc986a432d6a84a2eee40329b5b0"
       },
       {
         "id": "karriere_at:10041092",
@@ -590,10 +590,10 @@
         "url": "https://www.karriere.at/jobs/10041092",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "13.12.2026",
         "snippet": "Beratung bei Kapitalmarkttransaktionen und Finanzierungen. Abgeschlossenes Jurastudium und sehr gute Deutsch-/Englischkenntnisse erforderlich. Mitarbeit an komplexen Projekten in einem internationalen Umfeld.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "dffa2cb8bf3f65bcfa327733c95c3811f62737d94a0ed584923b492727b3467c"
+        "fingerprint": "5a2f4118ad3ea3749bae9f75500c6771051bd3a20e20a7e7c3e0c3139e3d4149"
       },
       {
         "id": "karriere_at:10038473",
@@ -604,10 +604,10 @@
         "url": "https://www.karriere.at/jobs/10038473",
         "salary": "ab 55.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "13.12.2026",
         "snippet": "Beratung nationaler/internationaler Mandanten in Zivil- und Unternehmensrecht, Analyse von Chancen/Risiken, Erstellung von Gutachten. 2-4 Jahre Berufserfahrung im Bereich Dispute Resolution erforderlich. Flexible Arbeitszeiten und Homeoffice.",
         "first_seen": "2026-11-14T23:10:25.961169Z",
-        "fingerprint": "8036b45f0d93d06fc4853a3f98334dc553c5733994fd0e0094d9ffe4e967fad7"
+        "fingerprint": "68de89be5bc749815332532c216b9f16f3e4572df3917253a0fe5590c6d259dd"
       },
       {
         "id": "karriere_at:10040981",
@@ -632,10 +632,10 @@
         "url": "https://www.karriere.at/jobs/7908950",
         "salary": "ab 70.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Datenschutzexpert:in Legal & Compliance Als eine der führenden Versicherungen wissen wir, dass wir gemeinsam mehr bewegen können. Bei UNIQA sind wir deshalb die Gemeinschaft...",
         "first_seen": "2026-11-12T10:13:57.172902Z",
-        "fingerprint": "154dda5f9404dc2861d5fef6cd3a0f0728f3749bab43fd55958442d30babcbe1"
+        "fingerprint": "ce6d0479eb182e11f78845e440d2269d8324beb5437776ea8285d3f0e71ff4ff"
       },
       {
         "id": "karriere_at:7905509",
@@ -688,10 +688,10 @@
         "url": "https://www.karriere.at/jobs/7922438",
         "salary": "ab 44.144,24 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Schadenreferent:in / Jurist:in Haftpflichtschaden Als eine der führenden Versicherungen wissen wir, dass wir gemeinsam mehr bewegen können. Bei UNIQA sind wir deshalb die...",
         "first_seen": "2026-12-10T08:33:52.198992Z",
-        "fingerprint": "4731a055b7264dcb2904c6627a4ac9a28916126309abf7d9a88e4e029bb3d7e3"
+        "fingerprint": "c9b03b6a6a5a2aa4ebf12bd0dd22ab60017daa0db5547a46d75943b9c13f66dc"
       },
       {
         "id": "karriere_at:7917923",
@@ -702,10 +702,10 @@
         "url": "https://www.karriere.at/jobs/7917923",
         "salary": "ab 3.800 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Make your way to the top. Rechtsanwaltsanwärter Banking & Finance (m/w/d) Location: Wien Position: Vollzeit, ab sofort Compensation: EUR 3.800,- brutto (All-in-Gehalt) Apply Now...",
         "first_seen": "2026-12-02T03:49:58.728871Z",
-        "fingerprint": "cb3607785b6c72eaaf993e11434e066261bb8ae7c5a4651b4ed2474af1713623"
+        "fingerprint": "3c5625242afa484f54a82808539c1e2975e5c30776f9b2fdc418d32f9467cbfa"
       },
       {
         "id": "karriere_at:7922129",
@@ -716,10 +716,10 @@
         "url": "https://www.karriere.at/jobs/7922129",
         "salary": "ab 35.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Tätigkeiten: Administrative und organisatorische Unterstützung unserer Rechtsanwält:innen und juristischen Mitarbeiter:innen, Klassische Sekretariatsagenden wie Terminkoordination, Reisemanagement, Postbearbeitung...",
         "first_seen": "2026-12-09T19:28:45.829965Z",
-        "fingerprint": "5419b9981d463340de5de0e9265a2a210045f5727c21f8ce541e9de5ccb20849"
+        "fingerprint": "d30c176e80cbe964ad492fdadf9e85634b3ea4fa3fb08ab341ee92e488cb5217"
       },
       {
         "id": "karriere_at:7922435",
@@ -730,10 +730,10 @@
         "url": "https://www.karriere.at/jobs/7922435",
         "salary": "ab 44.144,24 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Schadensreferent:in / Jurist:in Auslandsschaden Als eine der führenden Versicherungen wissen wir, dass wir gemeinsam mehr bewegen können. Bei UNIQA sind wir deshalb die Gemeinschaft...",
         "first_seen": "2026-12-10T08:33:52.198992Z",
-        "fingerprint": "5900b054ec1ecd8c81b4e604be89b200d12503486a9484c61f758bcc0d81cafb"
+        "fingerprint": "61d9c8407b17bb3de5fac56d49760d5afcea35301996471ad2165b00a6812453"
       },
       {
         "id": "karriere_at:7929092",
@@ -856,10 +856,10 @@
         "url": "https://www.karriere.at/jobs/7925981",
         "salary": "ab 53.003,91 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Jetzt bewerben Jurist:in Arbeitsrecht Prozessführung, ÖBB-BCC GmbH Wien-Leopoldstadt, Wien, Österreich, Normalarbeitszeit Gleitzeit, 38,5 Std. req26448 Wir möchten...",
         "first_seen": "2026-12-16T07:59:44.814539Z",
-        "fingerprint": "5edeb84b670aa75e40e93687770a655808e96c4f7f17d0993959da4f3974f6c7"
+        "fingerprint": "619e768e7c1b52cc9f648b9d74945d7da1424d53a59593178ae639f46873d825"
       },
       {
         "id": "karriere_at:7923992",
@@ -870,10 +870,10 @@
         "url": "https://www.karriere.at/jobs/7923992",
         "salary": "ab 66.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Ihre Aufgaben: Mit Ihrer Expertise vertreten Sie die Interessen der österreichischen Wirtschaftstreibenden gegenüber Stakeholdern aus der Politik, Interessenvertretungen und der Verwaltung. Sie begleiten legislative...",
         "first_seen": "2026-12-14T23:27:44.421646Z",
-        "fingerprint": "f2b432a0a86090e4a74eff5480bd6f354c5f7e06add66d96546b40cb90c6e6ba"
+        "fingerprint": "98f5aa29d3a7e587fb8648fa9ddf384997259911150ebe8bcabdf6d17795e2b7"
       },
       {
         "id": "karriere_at:7859012",
@@ -926,10 +926,10 @@
         "url": "https://www.karriere.at/jobs/7892917",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Manager:in Tax/ Steuerberater:in (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Fundierte Beratung von nationalen und internationalen...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "690d7c44ceb080af6abe70fa3316bdace65d829c2f55bbd250357b3117c5dd08"
+        "fingerprint": "575cba8ec13d945171748dd46c755bbc6c326e46a49ea096cadc41497fe41202"
       },
       {
         "id": "karriere_at:7917824",
@@ -940,10 +940,10 @@
         "url": "https://www.karriere.at/jobs/7917824",
         "salary": "ab 38.500 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "AML/AFC Compliance Specialist (w/m/d) Wien | Vollzeit | ab sofort | EY Law Team & Umfeld Das 24-köpfige New Technologies Team rund um Martin Hanzl berät nationale und internationale...",
         "first_seen": "2026-12-02T03:49:58.728871Z",
-        "fingerprint": "49dbbb297eb24309a250588601740120db28043875048d7e0fdfd6cf75a7265e"
+        "fingerprint": "fdfe8faa8dfdf058d68dd8ce823dee46a83ea823b0571f8ea6a1af4d7055f861"
       },
       {
         "id": "karriere_at:7892908",
@@ -954,10 +954,10 @@
         "url": "https://www.karriere.at/jobs/7892908",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Manager:in Reporting Process Implementation Advisory (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Als Projektleiter:in verantwortest...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "e37142331eb252197faa70536a028904875dee4bc99650147a725b5a582334b0"
+        "fingerprint": "c1edaf20707230d13c139cfd483926868d7cce2c39a4c427c040f21f9049e754"
       },
       {
         "id": "karriere_at:7892851",
@@ -968,10 +968,10 @@
         "url": "https://www.karriere.at/jobs/7892851",
         "salary": "ab 3.200 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "(Senior) Associate Tax, Konzern- & Umgründungssteuerrecht (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Durchführung juristischer...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "34310bdb6b3892a572240bafce9b19ae45cd00a2d95d146100b98024e1d482c9"
+        "fingerprint": "aa61b3e301454afba34b8e610ccdfcac6c67037d15df96b90f14f1acce5e2fee"
       },
       {
         "id": "karriere_at:7892848",
@@ -982,10 +982,10 @@
         "url": "https://www.karriere.at/jobs/7892848",
         "salary": "ab 3.200 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "(Senior) Associate Tax, Arbeits-, Sozialversicherungs- & Lohnsteuerrecht (m/w/d) Mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Laufende Betreuung...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "b5980e247377a0d7ad14eade8f9ec4fa371b2cfef4fce4951a71d0b459f40a7d"
+        "fingerprint": "b166836d33bd38caa852ceefea43ed758fd1345d4bd4c7f7ecb39a294356ff1a"
       },
       {
         "id": "karriere_at:7892935",
@@ -996,10 +996,10 @@
         "url": "https://www.karriere.at/jobs/7892935",
         "salary": "ab 3.800 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Senior Associate Audit (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Planung und Durchführung von Jahres- und Konzernabschlussprüfungen...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "4e853416263cc818e60fa6c68a30de2e2fc79bb39402da1dbaa10d66724b4fb8"
+        "fingerprint": "881f2810af9cdf6bae3f39d7f3db9bc1cfb6cd72d0af85e8799de397ea064481"
       },
       {
         "id": "karriere_at:7892860",
@@ -1010,10 +1010,10 @@
         "url": "https://www.karriere.at/jobs/7892860",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "(Senior) Manager:in Tax/ Steuerberater:in, International Tax/ Transfer Pricing (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Beratungstätigkeiten...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "6332fed2eb80b3c49f5c08dcdacd325c0264f1e7cd2d6f6646041e1bb896033c"
+        "fingerprint": "eb57ae3b2582bfe1c25b067993b34fd202f1d3461d3008c094897c73abb74a12"
       },
       {
         "id": "karriere_at:7871059",
@@ -1024,10 +1024,10 @@
         "url": "https://www.karriere.at/jobs/7871059",
         "salary": "ab 43.400 € jährlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Verantwortlichkeiten, Begleitung nationaler und internationaler Konzerne bei steuerlichen Fragestellungen mit Schwerpunkt auf Verrechnungspreisen, Entwicklung und Umsetzung von Verrechnungspreislösungen...",
         "first_seen": "2026-11-24T15:45:56.949889Z",
-        "fingerprint": "6f67c7645581f978e51298bcdfa5cee3c6094b2155c8650bacdfce0c4ab509bb"
+        "fingerprint": "05d0760180e18b4ccfcdfea64a429a755192a4e72ae967963edf2e1e2e8d8001"
       },
       {
         "id": "karriere_at:7892902",
@@ -1038,10 +1038,10 @@
         "url": "https://www.karriere.at/jobs/7892902",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Manager:in Combined Audit & Tax (m/w/d) ...mehr über diese Bereiche findest du unter Audit und Tax! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Prüfungsleitung von Jahresabschluss-...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "d3e73cb01139259162696c020091edffbd2d980ab4932c113040b9ac648f1f40"
+        "fingerprint": "9634ab16cc9c2f991acac7f0ff4d8d13a2a1b87821a7d17878a166dc30efe97a"
       },
       {
         "id": "karriere_at:7892956",
@@ -1164,10 +1164,10 @@
         "url": "https://www.karriere.at/jobs/7926494",
         "salary": "ab 52.080 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Ihre Aufgaben: Gezielte Aus- und Weiterbildung durch interne und externe Fachseminare (fachlich, Soft Skills) Flexibilität hinsichtlich der Arbeitszeiten, Zahlreiche Benefits, Social Events und ein umfangreiches...",
         "first_seen": "2026-12-16T07:59:44.814539Z",
-        "fingerprint": "504ab4738b9cdd0eecd5799722fd8b7de20ce80b28e5fdcd42fc25889dc15a71"
+        "fingerprint": "e447210a065a1a658476655a7f8e607a63642ecc636e406d73c67e3f270caf51"
       },
       {
         "id": "karriere_at:7860781",
@@ -1205,12 +1205,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Jurist-m-w-d-Wien-ISG-Personalmanagement-GmbH--1020614-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": "Vollzeit",
         "published_at": "2026-12-14T10:45:41+01:00",
         "department": null,
-        "snippet": "ISG Personalmanagement GmbH * Wien * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - Arbeitsrecht | Vertragsrecht | Kinder- und Jugendrecht - Wien/Vollzeit - Das August Aichhorn Haus engagiert sich für die Betreuung, Begleitung und Förderung von Kindern und Jugendlichen in herausfordernden Lebenssituationen und leistet damit einen wertvollen gesellschaftlichen Beitrag. Im Zuge der organisatorischen und strategischen Weiterentwicklung wird eine neue juristische Position geschaffen. Dafür suchen wir eine fachlich versierte, lösungsorientierte und verantwortungsbewusste Persönlichkeit, die ihre juristische Expertise in einem sinnstiftenden Umfeld einbringen und die internen rechtlichen Strukturen maßgeblich mitgestalten möchte. * Eigenständige Bearbeitung rechtlicher Fragestellungen innerhalb der Organisation * Juristische Beratung der , und internen Fachbereiche",
+        "snippet": "Jurist (m/w/d) Arbeitsrecht | Vertragsrecht | Kinder- und JugendrechtWien/Vollzeit Das August Aichhorn Haus engagiert sich für die Betreuung, Begleitung und Förderung von Kindern und Jugendlichen in herausfordernden Lebenssituationen und leistet damit einen wertvollen gesellschaftlichen",
         "first_seen": "2026-12-14T23:27:48.755168Z",
-        "fingerprint": "4821ab0e17c9cf3cfa45d5a5af998caba2c2ce9c20d36563ffbad66137419991"
+        "fingerprint": "12eb354cb0606fb3e38e221b3f318e3666b223424d1844a7c0ce3f5169647f96"
       },
       {
         "id": "stepstone:1012187",
@@ -1223,7 +1223,7 @@
         "employment_type": "Home Office",
         "published_at": "2026-12-12T14:02:03+01:00",
         "department": "Home Office",
-        "snippet": "Hands-on Erfahrung im Vollstreckungsrecht: Du bist Jurist oder hast mindestens 5 Jahre praktische Erfahrung in der Vorbereitung und Begleitung von Exekutionsverfahren – inklusive Zwangsversteigerungen. Dafür suchen wir dich als erfahrenen Legal Expert, der den rechtlichen Prozess in diesem Bereich von Grund auf mitgestaltet.",
+        "snippet": "EOS ist ein führendes Inkassounternehmen und Investor in Forderungsportfolios – mit über 6.000 Mitarbeitenden in über 25 Ländern. Jetzt gehen wir den nächsten Schritt: Wir bauen in Österreich ein weiteres Geschäftsfeld auf – besichertes Forderungsmanagement. Dafür suchen wir dich als erfahrenen Lega",
         "first_seen": "2026-10-28T14:28:29.933486Z",
         "fingerprint": "8738ace0e8729705519890cfa276e9edbd9c1e06eea74b4f66a96d465a2d6316"
       },
@@ -1235,12 +1235,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Jurist-w-m-d-mit-Fokus-Arbeitsrecht-Gleichbehandlung-Wien-Buchhaltungsagentur-des-Bundes-Anstalt-oeffentlichen-Rechtes--1012865-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-14T05:15:58+01:00",
         "department": null,
-        "snippet": "Buchhaltungsagentur des Bundes Anstalt öffentlichen Rechtes * Wien * Feste Anstellung * Vollzeit - Aufgaben - In dieser Position unterstützen Sie unser Team bei der Umsetzung eines neuen gesetzlichen bzw. regulatorischen Rahmens. Dabei fungieren wir als zentrale Schnittstelle für Unternehmen, die gesetzlich vorgesehene Informationen an uns übermitteln. Sie sorgen gemeinsam mit unserem Team dafür, dass die gesetzlichen Anforderungen für die betroffenen Unternehmen verständlich und praktisch handhabbar werden. * Sie analysieren konkrete Sachverhalte und rechtliche Fragestellungen von Unternehmen, insbesondere im Zusammenhang mit unterschiedlichen Unternehmens- und Beschäftigungsstrukturen sowie betrieblichen Veränderungen, und bereiten rechtliche Einschätzungen in Abstimmung mit der Gruppenleitung vor * Sie formulieren komplexe gesetzliche Anforderungen verständlich und ...",
+        "snippet": "In dieser Position unterstützen Sie unser Team bei der Umsetzung eines neuen gesetzlichen bzw. regulatorischen Rahmens. Dabei fungieren wir als zentrale Schnittstelle für Unternehmen, die gesetzlich vorgesehene Informationen an uns übermitteln. Sie sorgen gemeinsam mit unserem Team dafür, dass die g",
         "first_seen": "2026-10-30T19:40:17.972954Z",
-        "fingerprint": "de67631470758f9830606b986b8c7f0d732c6cf58bc7b8287245aeb29e34e6b7"
+        "fingerprint": "71d66a3fde9e9ab4e4119236144368fb649765776d4439a69766f9afba8e94d1"
       },
       {
         "id": "stepstone:1015508",
@@ -1253,7 +1253,7 @@
         "employment_type": null,
         "published_at": "2026-12-12T14:02:03+01:00",
         "department": null,
-        "snippet": "Jurist :in mit Schwerpunkt europäisches Arbeits- und Sozialrecht,",
+        "snippet": "lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Für eine etablierte Interessenvertretung im wirtschaftspolitischen Umfeld suchen wir zum ehestmöglichen Dienstbeginn für ihr Büro in Wien eine engagierte Jurist:in mit Schwerpunkt europäisches Arbeits-",
         "first_seen": "2026-11-12T18:26:01.408325Z",
         "fingerprint": "73e892f09961cf4ef8073c844d6dc849adf5de84852e8b7b2646f3c86b3cb207"
       },
@@ -1265,12 +1265,12 @@
         "location": "1030 Wien",
         "url": "https://www.stepstone.at/stellenangebote--Legal-Corporate-Affairs-Specialist-m-w-d-1030-Wien-Bio-Oil-Group--1013777-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-19T11:02:02+01:00",
-        "department": null,
-        "snippet": "Bio Oil Group * 1030 Wien * Feste Anstellung * Vollzeit - Schnelle Bewerbung - Bio Oil ist eine europaweit tätige Unternehmensgruppe mit klarem Fokus auf die Herstellung von Biodiesel aus Altspeiseöl. Unser Leitgedanke ist es, Abfallstoffe einer sinnvollen energetischen Nutzung zuzuführen: FROM WASTE TO ENERGY. Die Kernkompetenzen der Bio Oil Gruppe umfassen die Produktion und den Vertrieb von abfallbasiertem Biodiesel sowie die Beschaffung des dafür benötigten Rohstoffs durch eigene Altspeiseölsammlung und Altspeiseölhandel. Dafür verfügen wir über chemische Industrieanlagen, eigene Aufbereitungsanlagen zur Veredelung von Altspeiseöl und ein weit verzweigtes Sammelnetzwerk, das eine nachhaltige Rohstoffversorgung sicherstellt. Zur Verstärkung unserer Rechtsabteilung suchen wir eine engagierte Persönlichkeit, die uns in gesellschaftsrechtlichen und vertraglichen Angelegenheiten ...",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Bio Oil ist eine europaweit tätige Unternehmensgruppe mit klarem Fokus auf die Herstellung von Biodiesel aus Altspeiseöl. Unser Leitgedanke ist es, Abfallstoffe einer sinnvollen energetischen Nutzung zuzuführen: FROM WASTE TO ENERGY. Die Kernkompetenzen der Bio Oil Gruppe umfassen die Produktion un",
         "first_seen": "2026-11-04T09:58:38.546220Z",
-        "fingerprint": "683a403f7359e1063a00df00f8665ab0cd32c8bd31ca263b10560dfddb596e47"
+        "fingerprint": "eaa2ca2fad55b42626b8a43188ea7ca4ed9bec25195f8fcf170166add0407a2d"
       },
       {
         "id": "stepstone:976441",
@@ -1283,7 +1283,7 @@
         "employment_type": "Home Office",
         "published_at": "2026-12-18T00:41:56+01:00",
         "department": "Home Office",
-        "snippet": "Mit rund 140 Mitarbeiter:innen, davon über 70 Jurist :innen, bieten wir unseren Mandant:innen in interdisziplinären Praxisgroups die perfekte Mischung aus fachspezifischem Know-how und jahrelanger Erfahrung. * Moderne Büroräumlichkeiten in Wiener Top-Lage neben dem Juridicum mit Einzelbüros für unsere Jurist :innen und sehr guter Verkehrsanbindung",
+        "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
         "fingerprint": "b24e06e52b00940a9a5d4c9798b25f17d9ed355245b9bf2c1511013960393183"
       },
@@ -1295,12 +1295,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwalt-Transaktionen-w-m-d-Wien-l-m-executive-search-consulting-gmbh--995186-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-17T10:02:02+01:00",
         "department": null,
-        "snippet": "l & m executive search & consulting gmbh * Wien * Feste Anstellung * Vollzeit - lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Wir verstärken aktuell eine renommierte Wiener Anwaltskanzlei, die für exzellente Beratung im Bereich M&A und Gesellschaftsrecht steht. Auf Basis einer gewachsenen Sozietätsstruktur werden hier komplexe nationale und internationale Transaktionen mit höchster juristischer Präzision und ausgeprägtem wirtschaftlichem Verständnis begleitet. Mandanten schätzen insbesondere die persönliche Betreuung, die Transaktionstiefe und die effiziente Umsetzung anspruchsvoller Deals. Zur Verstärkung des spezialisierten Wiener Teams suchen wir einen Rechtsanwalt (w/m/d) Transaktionen (Unternehmen / Beteiligungen) * Beratung bei Unternehmenskäufen und -verkäufen, Beteiligungsstrukturen und Joint Ventures",
+        "snippet": "lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Wir verstärken aktuell eine renommierte Wiener Anwaltskanzlei, die für exzellente Beratung im Bereich M&A und Gesellschaftsrecht steht. Auf Basis einer gewachsenen Sozietätsstruktur werden hier kompl",
         "first_seen": "2026-07-29T16:37:27.029091Z",
-        "fingerprint": "f844fca5f2f7a83b0359435ea445c04493c9d0aa819c02a32c100295b566b246"
+        "fingerprint": "a69d07431b91eb207bc5e8c5df92bc2f1519dd10ba6997828fdc90244f51f1bd"
       },
       {
         "id": "stepstone:1015213",
@@ -1310,12 +1310,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerter-in-m-w-d-Schwerpunkt-Energie-und-Umweltrecht-Wien-Niederhuber-Partner-Rechtsanwaelte-GmbH--1015213-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Home Office, Feste Anstellung",
+        "employment_type": "Home Office",
         "published_at": "2026-12-16T12:02:02+01:00",
-        "department": "Home Office",
-        "snippet": "Niederhuber & Partner Rechtsanwälte GmbH * Wien * Feste Anstellung * Home Office, Vollzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkehr. Du* möchtest mit deinem juristischen Geschick einen Beitrag zur Energiewende und zu einer nachhaltigen Zukunft leisten? Dann bist du bei uns genau richtig! Zur Verstärkung unseres Teams am Standort Wien suchen wir eine:n engagierte:n und thematisch interessierte:n - Rechtsanwaltsanwärter:in (m/w/d) Schwerpunkt Energie- und Umweltrecht - Dein Aufgabengebiet * Prüfung alltäglicher sowie spezieller Rechtsfragen aus unterschiedlichen Rechtsmaterien des ...",
+        "department": "Schnelle Bewerbung, Home Office",
+        "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
         "first_seen": "2026-11-11T14:07:40.140363Z",
-        "fingerprint": "59374261cf4172f70ea74c4249f5f4fd551f1030cf470e4f75b6ad4fdbb48911"
+        "fingerprint": "000be367788cc4439f541bd8e032a24c44c17f7fff11ac57c28f9905e954c8b6"
       },
       {
         "id": "stepstone:1020745",
@@ -1325,12 +1325,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwalt-Rechtsanwaltsanwaerter-mit-RA-Pruefung-m-w-d-Oeffentliches-Wirtschaftsrecht-Wien-l-m-executive-search-consulting-gmbh--1020745-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-15T11:43:31+01:00",
         "department": null,
-        "snippet": "l & m executive search & consulting gmbh * Wien * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Unsere Auftraggeberin ist eine führende Wirtschaftskanzlei in Wien, die national und international im Wirtschafts- und Steuerrecht berät. Sie betreut hochkomplexe Mandate, von großen Transaktionen, über anspruchsvolle Rechtsstreitigkeiten bis hin zur Vertretung in öffentlich-rechtlichen Verfahren. Engagement, erstklassige Expertise und eine hervorragende Reputation zeichnen diese Kanzlei aus. Zur Verstärkung des Teams suchen wir ab sofort in Vollzeit eine engagierte Persönlichkeit als Rechtsanwalt / Rechtsanwaltsanwärter mit RA-Prüfung (m/w/d) Öffentliches Wirtschaftsrecht - Ihre Aufgaben * Bearbeitung nationaler und internationaler Mandate im gesamten öffentlichen Recht, mit ...",
+        "snippet": "lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Unsere Auftraggeberin ist eine führende Wirtschaftskanzlei in Wien, die national und international im Wirtschafts- und Steuerrecht berät. Sie betreut hochkomplexe Mandate, von großen Transaktionen, über",
         "first_seen": "2026-12-15T17:01:05.150545Z",
-        "fingerprint": "a36a40562cdb5e9f835943b188c836ad37ac99e73fd282408e08cd2c76a3627e"
+        "fingerprint": "33be1b751787b90c3dd030165fa41580051cae638aba229b71240b189a959365"
       },
       {
         "id": "stepstone:1020743",
@@ -1340,12 +1340,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwalt-m-w-d-mit-Partnerperspektive-Corporate-MA-Wien-l-m-executive-search-consulting-gmbh--1020743-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-15T11:39:20+01:00",
         "department": null,
-        "snippet": "l & m executive search & consulting gmbh * Wien * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Unsere Auftraggeberin ist eine führende Wirtschaftskanzlei in Wien, die national und international im Wirtschafts- und Steuerrecht berät. Sie betreut hochkomplexe Mandate, von großen Transaktionen, über anspruchsvolle Rechtsstreitigkeiten bis hin zur Vertretung in öffentlich-rechtlichen Verfahren. Engagement, erstklassige Expertise und eine hervorragende Reputation zeichnen diese Kanzlei aus. Im Zuge der langfristigen Weiterentwicklung der Praxisgruppe Corporate / M&A suchen wir eine unternehmerisch denkende Persönlichkeit als Rechtsanwalt (m/w/d) mit Partnerperspektive – Corporate / M&A - Ihre Aufgaben * Bearbeitung nationaler und internationaler Mandate zu allen Fragen des ...",
+        "snippet": "lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Unsere Auftraggeberin ist eine führende Wirtschaftskanzlei in Wien, die national und international im Wirtschafts- und Steuerrecht berät. Sie betreut hochkomplexe Mandate, von großen Transaktionen, über",
         "first_seen": "2026-12-15T17:01:05.150545Z",
-        "fingerprint": "35c2a99b6ec8220202ac8025bc80e415428b204f85b74ce9f07a0c53e24d4934"
+        "fingerprint": "15c4107d2167bf7208326602a4439a2e43bdf98d66951d56cd569e202e091d3d"
       },
       {
         "id": "stepstone:994936",
@@ -1355,12 +1355,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaeltin-Rechtsanwalt-m-w-d-im-Immobilienrecht-Prozessrecht-Wien-l-m-executive-search-consulting-gmbh--994936-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-14T17:02:01+01:00",
         "department": null,
-        "snippet": "l & m executive search & consulting gmbh * Wien * Feste Anstellung * Vollzeit - lawyers & more – wir suchen die besten Köpfe – für den besten Arbeitgeber – heute und morgen. Die Kanzlei - Unser Kunde ist eine etablierte, angesehene Wiener Rechtsanwaltskanzlei mit exzellentem Ruf und einem profilierten Tätigkeitsbereich u.a. im Immobilien- und Prozessrecht. Die Kanzlei berät ein hochwertiges Mandantenportfolio – von Immobilienentwicklern und Bauunternehmen über Wohnbaugesellschaften bis hin zu internationalen Unternehmen und privaten Investoren. Du übernimmst echte Mandatsverantwortung – und wirst in einem kollegialen, wertschätzenden Umfeld dabei aktiv unterstützt, den Bereich Immobilienrecht nachhaltig mitzuprägen. Deine Aufgaben * Selbständige rechtliche Beratung und vollständige Abwicklung von Immobilienmandaten sowie Betreuung von Mandant:innen",
+        "snippet": "Die Kanzlei Unser Kunde ist eine etablierte, angesehene Wiener Rechtsanwaltskanzlei mit exzellentem Ruf und einem profilierten Tätigkeitsbereich u.a. im Immobilien- und Prozessrecht. Die Kanzlei berät ein hochwertiges Mandantenportfolio – von Immobilienentwicklern und Bauunternehmen über Wohnbauges",
         "first_seen": "2026-07-28T23:27:24.331085Z",
-        "fingerprint": "e694f810ad41874717221a642a4f0e2f661e76e7e5a88830e7cc302eac8abfaf"
+        "fingerprint": "6e69637513e1e07a84e795139bea3888e7eb12afe2b679b1da89e39578df3754"
       },
       {
         "id": "stepstone:934776",
@@ -1373,7 +1373,7 @@
         "employment_type": "Home Office",
         "published_at": "2026-12-13T00:35:55+01:00",
         "department": "Home Office",
-        "snippet": "Mit rund 140 Mitarbeiter:innen, davon über 70 Jurist :innen, bieten wir unseren Mandant:innen in interdisziplinären Praxisgroups die perfekte Mischung aus fachspezifischem Know-how und jahrelanger Erfahrung. * Moderne Büroräumlichkeiten in Wiener Top-Lage neben dem Juridicum mit Einzelbüros für unsere Jurist :innen und sehr guter Verkehrsanbindung",
+        "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
         "fingerprint": "78fb8fd3514deed47a160c7b5febf380f8396566c0692c71bd61d3debabc2072"
       },
@@ -1403,7 +1403,7 @@
         "employment_type": "Home Office",
         "published_at": "2026-12-12T00:47:14+01:00",
         "department": "Home Office",
-        "snippet": "Mit rund 140 Mitarbeiter:innen, davon über 70 Jurist :innen, bieten wir unseren Mandant:innen in interdisziplinären Praxisgroups die perfekte Mischung aus fachspezifischem Know-how und jahrelanger Erfahrung. * Moderne Büroräumlichkeiten in Wiener Top-Lage neben dem Juridicum mit Einzelbüros für unsere Jurist :innen und sehr guter Verkehrsanbindung",
+        "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit run",
         "first_seen": "2026-07-04T08:13:32.144750Z",
         "fingerprint": "d3cb4048158c21f0e49bddae2c4401b87b35f35a4a92d1cba598a544b13a7dce"
       },
@@ -1430,12 +1430,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Legal-Counsel-20-30h-Karenzvertretung-Wien-Axians-ICT-Austria-GmbH--1019343-inline.html",
         "salary": null,
-        "employment_type": "Teilzeit, Home Office, Feste Anstellung, Befristeter Vertrag",
+        "employment_type": "Home Office",
         "published_at": "2026-12-19T10:02:02+01:00",
         "department": "Home Office",
-        "snippet": "Axians ICT Austria GmbH * Wien * Befristeter Vertrag, Feste Anstellung * Home Office, Teilzeit - Über uns - Axians ICT Austria GmbH arbeitet in strategischen Partnerschaften in der IT-Dienstleistung mit über 30 Jahren Erfahrung. Mit unseren Business und Service Units unterstützen wir Unternehmen aller Größen und aus allen Branchen dabei ideenreiche IT-Lösungen und Geschäftsmodelle zu realisieren. Somit ermöglichen wir unseren Kunden eine höhere Qualität und Produktivität zu erreichen. Im Bereich Legal suchen wir Unterstützung für einen attraktiven und vielfältigen Job in Wien. Diese Position ist als Karenzvertretung befristet auf 2 Jahre. Bei guter Zusammenarbeit und entsprechender Möglichkeit freuen wir uns, dir auch darüber hinaus eine Perspektive in unserem Unternehmen bieten zu können. Deine Aufgaben",
+        "snippet": "Axians ICT Austria GmbH arbeitet in strategischen Partnerschaften in der IT-Dienstleistung mit über 30 Jahren Erfahrung. Mit unseren Business und Service Units unterstützen wir Unternehmen aller Größen und aus allen Branchen dabei ideenreiche IT-Lösungen und Geschäftsmodelle zu realisieren. Somit er",
         "first_seen": "2026-12-04T13:57:06.246417Z",
-        "fingerprint": "09b04afd07dc6ba5577fea977c1e363007a6c41a79f83887c2787024996c4a43"
+        "fingerprint": "11c16744e69f04bf0a93c20a27abde0bc7d39eabfc4ebdb1b2dc87d569416966"
       },
       {
         "id": "stepstone:1015493",
@@ -1445,12 +1445,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Anwalt-Anwaeltin-Zivilrecht-mit-Fokus-auf-Energierecht-m-w-d-Wien-Niederhuber-Partner-Rechtsanwaelte-GmbH--1015493-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-17T12:02:04+01:00",
-        "department": null,
-        "snippet": "Niederhuber & Partner Rechtsanwälte GmbH * Wien * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkehr. Du* möchtest dein juristisches Know-how einsetzen, um die Energiewende aktiv mitzugestalten und an den rechtlichen Fragestellungen der Zukunft mitzuwirken? Dann bist du bei uns genau richtig! Zur Verstärkung unseres Teams am Standort Wien suchen wir eine:n motivierte:n und thematisch gefestigte:n - Dein Aufgabengebiet * Arbeiten am Puls der Zeit: Zivilrecht für Energiewendeprojekte",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
         "first_seen": "2026-11-12T18:26:01.408325Z",
-        "fingerprint": "4ca96310a12724c7140341d20ac7c89e11890a48ad94e410c66da0b8bd77b628"
+        "fingerprint": "93258a7b0b02a8a5371cbba7fb35d6b11e6e331b63d230595f715416aeffab31"
       },
       {
         "id": "stepstone:1012176",
@@ -1460,12 +1460,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Disponent-in-Abwickler-in-Agrarhandel-Wien-Vimeksim-International-GmbH--1012176-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-17T13:02:02+01:00",
-        "department": null,
-        "snippet": "Vimeksim International GmbH * Wien * Feste Anstellung * Vollzeit - Schnelle Bewerbung - Vimeksim ist ein Getreidegroßhandelsunternehmen und handelt weltweit mit Getreide und Ölsaaten. Mittlerweile ist Vimeksim in 10 Ländern präsent und beschäftigt mehr als 600 Mitarbeiter. Von österreichischen Unternehmenssitz in Wien sichern wir die Versorgung des österreichischen Markes mit Getreide und Futtermitteln. Im Getreidehandel bedienen wir uns im In- und Export allen Transportmitteln (LKW, Bahn und Schiff). Um unseren Kunden und Lieferanten weiterhin einen reibungslosen Ablauf der Geschäftsabwicklung zu garantieren, verstärken wir ab sofort unser Team in der Disposition. Abwickler:in/Disponent:in Agrarhandel - Ihre Aufgaben * Planung der Zustellung und Abholung von Waren in Absprache mit Kunden und * Auftragsabwicklung und Anlage von Kontrakten, Transportaufträgen und Rechnungen im ERP- ...",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Vimeksim ist ein Getreidegroßhandelsunternehmen und handelt weltweit mit Getreide und Ölsaaten. Mittlerweile ist Vimeksim in 10 Ländern präsent und beschäftigt mehr als 600 Mitarbeiter. Von österreichischen Unternehmenssitz in Wien sichern wir die Versorgung des österreichischen Markes mit Getreide",
         "first_seen": "2026-10-28T14:28:29.933486Z",
-        "fingerprint": "544464a5ae788747bd3c8ef47a964cd60d86d20bc1688cb1f317aec48fd43ca8"
+        "fingerprint": "06f53cbe0998c2e21fe1eaa0e70528f7afc19f42a4d696d47f613d9013108eff"
       },
       {
         "id": "stepstone:1014036",
@@ -1475,12 +1475,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Fachexpert-in-in-der-Interessenvertretung-fuer-Rechtsberatung-auf-Bulgarisch-all-genders-mit-Erfahrung-in-Teilzeit-von-20-Wochenstunden-Wien-Oesterreichischer-Gewerkschaftsbund--1014036-inline.html",
         "salary": null,
-        "employment_type": "Teilzeit, Home Office, Befristeter Vertrag",
+        "employment_type": "Teilzeit, Home Office",
         "published_at": "2026-12-07T00:02:12+01:00",
-        "department": "Home Office",
-        "snippet": "Österreichischer Gewerkschaftsbund * Wien * Befristeter Vertrag * Home Office, Teilzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Der Österreichische Gewerkschaftsbund (ÖGB) ist eine überparteiliche Interessenvertretung unselbstständiger Erwerbstätiger mit 1,2 Mio. Mitgliedern. Wir vertreten die Interessen aller Arbeitnehmer:innen gegenüber Arbeitgebern, Staat und Parteien. Dabei arbeiten wir mit aller Kraft dafür, dass alle Menschen auf soziale Sicherheit vertrauen können, dass der vorhandene Wohlstand gerecht verteilt wird und dass alle Menschen - alt oder jung, Männer oder Frauen, beschäftigt oder arbeitslos, krank oder gesund, in Österreich geboren oder nicht - die gleichen Chancen haben. Wir wenden uns kompromisslos gegen jede Art von Diskriminierung, Rassismus, Faschismus und Diktatur und stehen für soziale Gerechtigkeit! Wir suchen per 1.12.2026 eine:n",
+        "department": "Schnelle Bewerbung, Home Office",
+        "snippet": "Der Österreichische Gewerkschaftsbund (ÖGB) ist eine überparteiliche Interessenvertretung unselbstständiger Erwerbstätiger mit 1,2 Mio. Mitgliedern. Wir vertreten die Interessen aller Arbeitnehmer:innen gegenüber Arbeitgebern, Staat und Parteien. Dabei arbeiten wir mit aller Kraft dafür, dass alle M",
         "first_seen": "2026-11-07T00:31:49.035784Z",
-        "fingerprint": "acb322cdf36ed07966bde63a6c7ad735816e49ce9c05aefba14ebac2981a336e"
+        "fingerprint": "f7e92b8ef0d8c0d5d75dd68db69841b460b1713f226909272992600db593708d"
       },
       {
         "id": "stepstone:1017983",
@@ -1490,12 +1490,12 @@
         "location": "Vienna",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaeltin-Rechtsanwalt-Baurecht-Vienna-Schiefer-Rechtsanwaelte-GmbH--1017983-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-11T09:51:42+01:00",
-        "department": null,
-        "snippet": "Schiefer Rechtsanwälte GmbH * Vienna * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Think new. Building the future. Schiefer Rechtsanwälte sucht einen Mitgestalter. Die Zukunft wird gebaut. Von Menschen, Unternehmen und Projekten, die neue Maßstäbe setzen. Bei Schiefer Rechtsanwälte beraten wir Mandanten dort, wo Recht, Wirtschaft und Realisierung zusammenkommen. Wir begleiten anspruchsvolle Bau- und Immobilienprojekte mit strategischem Blick, juristischer Präzision und dem Anspruch, nicht nur Probleme zu lösen, sondern Lösungen zu schaffen. Zur Verstärkung unseres Teams suchen wir einen Rechtsanwalt / Rechtsanwältin (m/w/d) mit Schwerpunkt Bau- und Immobilienrecht - Du möchtest nicht nur Schriftsätze bearbeiten, sondern Projekte verstehen, Entscheidungen begleiten und als juristischer Sparringspartner unserer Mandanten agieren? Dann passt du zu uns.",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Schiefer Rechtsanwälte sucht einen Mitgestalter. Die Zukunft wird gebaut. Von Menschen, Unternehmen und Projekten, die neue Maßstäbe setzen. Bei Schiefer Rechtsanwälte beraten wir Mandanten dort, wo Recht, Wirtschaft und Realisierung zusammenkommen. Wir begleiten anspruchsvolle Bau- und Immobilie",
         "first_seen": "2026-11-26T20:18:36.022214Z",
-        "fingerprint": "9c1e29b18040561628d458b811d0182b9ab8b947f0e30af8e52df7dedf52f153"
+        "fingerprint": "edbda5fe42cf473dbace9a0622411fe356665475595466997565a37ad63911e3"
       },
       {
         "id": "stepstone:1017984",
@@ -1505,12 +1505,12 @@
         "location": "Vienna",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaeltin-Rechtsanwalt-IT-Recht-Vienna-Schiefer-Rechtsanwaelte-GmbH--1017984-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": "Vollzeit",
         "published_at": "2026-12-11T04:56:38+01:00",
-        "department": null,
-        "snippet": "Schiefer Rechtsanwälte GmbH * Vienna * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Think new. Recht neu denken. Wien I Vollzeit I sofort - Schiefer Rechtsanwälte sucht Verstärkung. Die digitale Welt verändert sich – und mit ihr die Fragen, die Unternehmen heute rechtlich bewegen. Bei Schiefer Rechtsanwälte denken wir Recht neu: Wir verbinden juristische Präzision mit technologischem Verständnis, unternehmerischem Denken und dem Mut, neue Wege zu gehen. Zur Verstärkung unseres Teams suchen wir einen Rechtsanwalt/Rechtsanwältin (m/w/d) mit Schwerpunkt IT-Recht - der nicht nur Gesetze kennt, sondern versteht, wie Technologie Märkte verändert. Aufgaben * Gestaltung und Verhandlung moderner IT-Verträge – von Software und Cloud über SaaS bis hin zu digitalen Plattformen * Beratung zu Datenschutz, Datenökonomie und IT-Compliance",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Think new. Recht neu denken. Wien I Vollzeit I sofort Schiefer Rechtsanwälte sucht Verstärkung. Die digitale Welt verändert sich – und mit ihr die Fragen, die Unternehmen heute rechtlich bewegen. Bei Schiefer Rechtsanwälte denken wir Recht neu: Wir verbinden juristische Präzision mit technologischem",
         "first_seen": "2026-11-26T20:18:36.022214Z",
-        "fingerprint": "deb34a27511acff8b0d7b8d1491ea19b94d2e60ea6260fa13c2ff6f59ebc377e"
+        "fingerprint": "2ba837ea9466e73128f52059ca00a9263300987fa3e9fd35713f2fcc0c9ba8c5"
       },
       {
         "id": "stepstone:1018367",
@@ -1520,12 +1520,12 @@
         "location": "Vienna",
         "url": "https://www.stepstone.at/stellenangebote--Advocacy-Communications-Officer-w-m-d-Vienna-LIGHT-FOR-THE-WORLD--1018367-inline.html",
         "salary": null,
-        "employment_type": "Teilzeit, Home Office, Feste Anstellung",
+        "employment_type": "Home Office",
         "published_at": "2026-12-14T06:55:17+01:00",
-        "department": "Home Office",
-        "snippet": "LIGHT FOR THE WORLD * Vienna * Feste Anstellung * Home Office, Teilzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Bei Licht für die Welt glauben wir an eine Welt, in der Menschen mit Behinderungen und Augenerkrankungen ihre Rechte auf Gesundheit, Bildung, Arbeit und Schutz in Notfällen voll ausüben können. In Zusammenarbeit mit Partner*innen treiben wir nachhaltigen Wandel voran, um Menschen mit Behinderungen zu befähigen, in allen Lebensbereichen uneingeschränkt teilzunehmen. Ihre Aufgaben - Als Advocacy & Communications Officer gestalten Sie aktiv Advocacy-Initiativen zur Förderung der Inklusion und Rechte von Menschen mit Behinderungen in der internationalen Zusammenarbeit und humanitären sowie der Augengesundheit. Der Schwerpunkt liegt in der externen Kommunikation. Sie arbeiten auf nationaler Ebene (Österreich), wo Sie die Advocacy Expert Austria unterstützen.",
+        "department": "Schnelle Bewerbung, Home Office",
+        "snippet": "Bei Licht für die Welt glauben wir an eine Welt, in der Menschen mit Behinderungen und Augenerkrankungen ihre Rechte auf Gesundheit, Bildung, Arbeit und Schutz in Notfällen voll ausüben können. In Zusammenarbeit mit Partner*innen treiben wir nachhaltigen Wandel voran, um Menschen mit Behinderungen z",
         "first_seen": "2026-11-29T08:53:42.629553Z",
-        "fingerprint": "273b26dad515f166e52530bb4ce1cf5ef89bd0b9994aab1dbda0b8dbccfcbb9e"
+        "fingerprint": "b387b797376fb58b942f8672822635cba3f787b1275da2be4d62b6272ff198e0"
       },
       {
         "id": "stepstone:1004972",
@@ -1535,12 +1535,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Senior-Legal-Counsel-Technology-AI-IT-Law-m-w-x-Wien-BearingPoint-GmbH--1004972-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Home Office, Feste Anstellung",
+        "employment_type": "Home Office",
         "published_at": "2026-12-10T00:16:07+01:00",
         "department": "Home Office",
-        "snippet": "BearingPoint GmbH * Wien * Feste Anstellung * Home Office, Vollzeit - BearingPoint ist eine unabhängige Management- und Technologieberatung mit europäischen Wurzeln und globaler Reichweite, die Unternehmen mithilfe moderner Technologien transformiert. Wir unterstützen Unternehmen bei der Transformation, indem wir fundiertes Branchenwissen mit starken Kompetenzen in Strategie, Geschäftsprozessen, Technologie und KI kombinieren. Unsere Beraterteams arbeiten dabei in unterschiedlichsten Industrien – immer nah am Kunden. Spezialisierte SAP- und Microsoft-Einheiten, ein starker Fokus auf KI sowie ergebnisorientierte Softwarelösungen ermöglichen maßgeschneiderte, innovative Lösungen für die Herausforderungen unserer Kunden. Du möchtest die rechtlichen Rahmenbedingungen für Software, digitale Produkte und KI-Anwendungen aktiv mitgestalten?",
+        "snippet": "BearingPoint ist eine unabhängige Management- und Technologieberatung mit europäischen Wurzeln und globaler Reichweite, die Unternehmen mithilfe moderner Technologien transformiert. Wir unterstützen Unternehmen bei der Transformation, indem wir fundiertes Branchenwissen mit starken Kompetenzen in St",
         "first_seen": "2026-09-15T15:05:35.409732Z",
-        "fingerprint": "123c2a56344a36ce67f418cdb76fbfb2dd2c0b4ff1308c6fc72b5666690e5ab3"
+        "fingerprint": "b012086f357c3f52e306a956d47d359d3a0fcf848781d48d7e431580ab88b5f5"
       },
       {
         "id": "stepstone:1020738",
@@ -1550,12 +1550,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Senior-Associate-Rechtsanwalt-m-w-d-Flug-Transport-und-Reiserecht-Wien-Vogeler-Rechtsanwaelte-Partnerschaft-mbB--1020738-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-15T07:36:28+01:00",
-        "department": null,
-        "snippet": "Vogeler Rechtsanwälte Partnerschaft mbB * Wien * Feste Anstellung * Vollzeit - Sei einer der ersten Bewerber - Schnelle Bewerbung - Zur Verstärkung unseres wachsenden Teams in Österreich suchen wir einen erfahrenen Rechtsanwalt (m/w/d), der uns auf Basis einer freien Mitarbeit unterstützt. Ihre Aufgaben - Als Teil unseres auf Flug-, Transport- und Reiserecht spezialisierten Teams beraten und vertreten Sie unsere Mandanten in haftungsrechtlichen, europarechtlichen und prozessrechtlichen Angelegenheiten. Sie übernehmen eigenverantwortlich die Bearbeitung gerichtlicher und außergerichtlicher Mandate, insbesondere im Bereich des österreichischen Zivil- und Zivilprozessrechts. Dabei arbeiten Sie eng mit unseren Teams in Deutschland und Österreich zusammen und unterstützen die Weiterentwicklung unserer anwaltlichen Tätigkeit in Österreich.",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Zur Verstärkung unseres wachsenden Teams in Österreich suchen wir einen erfahrenen Rechtsanwalt (m/w/d), der uns auf Basis einer freien Mitarbeit unterstützt.",
         "first_seen": "2026-12-15T17:01:05.150545Z",
-        "fingerprint": "60f8448b7fb2cf1216c693c822966dfcdde72e4ad859202fca7220cfd0b704d7"
+        "fingerprint": "22a0571faa2528f3fe3c02e74b77beacfc11f0354f56761a6b91a62c02be3056"
       },
       {
         "id": "stepstone:947468",
@@ -1568,7 +1568,7 @@
         "employment_type": "Home Office",
         "published_at": "2026-12-19T00:06:39+01:00",
         "department": "Home Office",
-        "snippet": "Mit rund 140 Mitarbeiter:innen, davon über 70 Jurist :innen, bieten wir unseren Mandant:innen in interdisziplinären Praxisgroups die perfekte Mischung aus fachspezifischem Know-how und jahrelanger Erfahrung.",
+        "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
         "fingerprint": "8d0b4bec75bb588f858b3daa66ddc9ea4c73a2cdceb42828e945153a3c0238bf"
       },
@@ -1583,7 +1583,7 @@
         "employment_type": null,
         "published_at": "2026-12-18T08:13:37+01:00",
         "department": null,
-        "snippet": "Verantwortlich gemeinsam mit dem Projekt-Direktor, Projekt-Manager, Projekt- Juristen, sowie kaufmännischen Projektleiter für die Budgetaufteilung, laufendes Kostenkontrolle, Vertrags- und Claimwesen,",
+        "snippet": "Die HR Group Personaldienstleistung ist spezialisiert auf Human Resources Management. Unsere Zielgruppen sind Fach- und Führungskräfte im kaufmännischen und technischen Bereich. Wir begleiten Absolvent:innen, Fachkräfte und Spezialist:innen auf ihrem Karriereweg und unterst",
         "first_seen": "2026-11-27T21:08:00.076569Z",
         "fingerprint": "a4471fb8990b17105a2ac64d0291418396eaee9a77acc436b85ca4409bbf48c0"
       },
@@ -1598,7 +1598,7 @@
         "employment_type": "Home Office",
         "published_at": "2026-12-17T14:10:36+01:00",
         "department": "Home Office",
-        "snippet": "Verantwortlich gemeinsam mit dem , , Projekt- Juristen, sowie kaufmännischen Projektleiter für die Budgetaufteilung, laufendes Kostenkontrolle, Vertrags- und Claimwesen,",
+        "snippet": "Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Wenn es um zukünftige Engineering-Technologien geht, stehen wir mit unseren Lösungen, die den Erfolg uns",
         "first_seen": "2026-11-26T20:18:36.022214Z",
         "fingerprint": "3f94552c473d3ec932f36d38b1bb2fe531fc0ec19abe95c99fd0c2fc3bf0d458"
       },
@@ -1613,7 +1613,7 @@
         "employment_type": null,
         "published_at": "2026-12-11T09:29:22+01:00",
         "department": null,
-        "snippet": "Wir setzen KI dort ein, wo sie unsere Jurist :innen unterstützt.",
+        "snippet": "Taylor Wessing ist eine globale Anwaltssozietät, die den innovativsten Menschen und Unternehmen der Welt beratend zur Seite steht. Unsere 16 Offices in 11 Jurisdiktionen verbinden das Beste aus lokalem Business-, Industrie- und Kultur Know-how mit internationaler Erfahrung, um unseren Mandant:innen",
         "first_seen": "2026-11-26T11:08:10.560308Z",
         "fingerprint": "ee2994718ad81d1ec79cfd6e1cdf3648ec81ea8936d4d62b9c976871c55e84dd"
       },
@@ -1625,12 +1625,12 @@
         "location": "1010 Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsassistent-in-fuer-30-40-Wochenstunden-1010-Wien-Kanzlei-Bachmann-Bachmann--1001468-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Teilzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-19T09:02:02+01:00",
-        "department": null,
-        "snippet": "Kanzlei Bachmann & Bachmann * 1010 Wien * Feste Anstellung * Teilzeit, Vollzeit - Schnelle Bewerbung - Wir beraten Klienten (Unternehmen und Privatpersonen) mit den Tätigkeitsschwerpunkten Insolvenzrecht, Immobilienrecht, Vertragsrecht, Unternehmensrecht, Zivilrecht und Familienrecht. Zur Verstärkung unseres Teams suchen wir eine/n Rechtsanwaltsassistent/in für 30 - 40 Wochenstunden * Unterstützung im täglichen Alltag einer Anwaltskanzlei * Korrespondenz und Telefonate mit Mandanten, Gerichten, Behörden, etc. * Einbringen von Schriftsätzen * Honorarabrechnung, Erstellung von Leistungsverzeichnissen und gerichtlichen Kostennoten * allgemeine Kanzleiorganisation, Postbearbeitung * AHS- oder HAK-Abschluss * Einschlägige Berufserfahrung in einer Rechtsanwalts- oder Notariatskanzlei ist Voraussetzung * perfekte Deutschkenntnisse in Wort und Schrift",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Wir beraten Klienten (Unternehmen und Privatpersonen) mit den Tätigkeitsschwerpunkten Insolvenzrecht, Immobilienrecht, Vertragsrecht, Unternehmensrecht, Zivilrecht und Familienrecht. Zur Verstärkung unseres Teams suchen wir eine/n Rechtsanwaltsassistent/in für 30 - 40 Wochenstunden",
         "first_seen": "2026-11-09T10:26:46.667981Z",
-        "fingerprint": "085d0165c3a7a590529f8fbbca6f1714dbeba321fea74ed729ebdeb6ca734afb"
+        "fingerprint": "52bcca3c1e64922b4c0c9432f8d6a4803a4427981e8ecbcb20caaa948fa5633e"
       },
       {
         "id": "stepstone:1018120",
@@ -1640,12 +1640,12 @@
         "location": "Wien",
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsassistenz-m-w-d-Juristische-Assistenz-im-Herzen-Wiens-Wien-DIS-AG--1018120-inline.html",
         "salary": null,
-        "employment_type": "Vollzeit, Feste Anstellung",
+        "employment_type": null,
         "published_at": "2026-12-18T11:02:02+01:00",
-        "department": null,
-        "snippet": "DIS AG * Wien * Feste Anstellung * Vollzeit - Schnelle Bewerbung - Suchst du eine abwechslungsreiche Aufgabe in einer renommierten Kanzlei? Organisierst du gerne und möchtest ein juristisches Team tatkräftig unterstützen? Dann bewirb dich jetzt als Rechtsanwaltsassistenz (m/w/d) und gestalte den Kanzleialltag aktiv mit! Über unseren Kunden - Unser Auftraggeber ist eine etablierte Rechtsanwaltskanzlei im ersten Bezirk in Wien, die für ihr professionelles und wertschätzendes Arbeitsumfeld bekannt ist. Die Kanzlei legt Wert auf eine langfristige Zusammenarbeit und bietet eine moderne Arbeitsumgebung. Die Position ist als Vollzeitstelle ausgeschrieben und richtet sich an engagierte Persönlichkeiten, die den Kanzleialltag mitgestalten möchten. Aufgaben * Unterstützt das juristische Team zuverlässig bei allen organisatorischen und administrativen Aufgaben",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Suchst du eine abwechslungsreiche Aufgabe in einer renommierten Kanzlei? Organisierst du gerne und möchtest ein juristisches Team tatkräftig unterstützen? Dann bewirb dich jetzt als Rechtsanwaltsassistenz (m/w/d) und gestalte den Kanzleialltag aktiv mit! Über unseren Kunden Unser Auftraggeber ist",
         "first_seen": "2026-11-27T12:03:26.022395Z",
-        "fingerprint": "db23f248a4cd04f15be8fe9b711048c44ee9faab1cd1d4d5447837b739537a64"
+        "fingerprint": "7638d8f66e9e20e34e6753eb0429b888d79f3dfc5b0f71cad2760db632208ce9"
       }
     ],
     "seen_ids": [
