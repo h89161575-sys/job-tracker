@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-24T01:22:40.214640Z",
+  "timestamp": "2026-12-24T07:50:20.915441Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
-        "last_success": "2026-12-24T01:22:40.214640Z",
+        "last_success": "2026-12-24T07:50:20.915441Z",
         "last_error": null,
         "count": 11
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-24T01:22:40.214640Z",
+        "last_success": "2026-12-24T07:50:20.915441Z",
         "last_error": null,
         "count": 1
       },
       "uniqa": {
         "label": "UNIQA",
-        "last_success": "2026-12-24T01:22:40.214640Z",
+        "last_success": "2026-12-24T07:50:20.915441Z",
         "last_error": null,
         "count": 4
       },
@@ -36,12 +36,12 @@
       "karriere_at": {
         "label": "karriere.at",
         "last_success": "2026-12-24T01:22:40.214640Z",
-        "last_error": null,
-        "count": 58
+        "last_error": "karriere.at error: HTTP 500: <!DOCTYPE html><html lang=\"de\" data-event-category=\"page: jobs\" ><head> <script>if(window.performance?.mark) { performance.mark(\"markup-preconnect\");\n}</script> <link rel=\"preconnect\" href=\"//kcdn.at\"",
+        "count": 57
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-24T01:22:40.214640Z",
+        "last_success": "2026-12-24T07:50:20.915441Z",
         "last_error": null,
         "count": 32
       }
@@ -1330,21 +1330,6 @@
         "fingerprint": "e4021acd705db9235cc04ac0540880cc2028ac14330ac92f13aeabc61fcb81ce"
       },
       {
-        "id": "stepstone:1015213",
-        "source": "stepstone",
-        "title": "Rechtsanwaltsanwärter:in (m/w/d) Schwerpunkt Energie- und Umweltrecht",
-        "company": "Niederhuber & Partner Rechtsanwälte GmbH",
-        "location": "Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerter-in-m-w-d-Schwerpunkt-Energie-und-Umweltrecht-Wien-Niederhuber-Partner-Rechtsanwaelte-GmbH--1015213-inline.html",
-        "salary": null,
-        "employment_type": "Home Office",
-        "published_at": "2026-12-23T12:02:01+01:00",
-        "department": "Schnelle Bewerbung, Home Office",
-        "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
-        "first_seen": "2026-11-11T14:07:40.140363Z",
-        "fingerprint": "2d36775489dccb1d7fd19145315932d9aa25dc72dfa77d2b3aaeb913a8a19c81"
-      },
-      {
         "id": "stepstone:1020745",
         "source": "stepstone",
         "title": "Rechtsanwalt / Rechtsanwaltsanwärter mit RA-Prüfung (m/w/d) Öffentliches Wirtschaftsrecht",
@@ -1373,6 +1358,21 @@
         "snippet": "lawyers & more – wir suchen die besten Köpfe für den besten Arbeitgeber – heute und morgen. Unsere Auftraggeberin ist eine führende Wirtschaftskanzlei in Wien, die national und international im Wirtschafts- und Steuerrecht berät. Sie betreut hochkomplexe Mandate, von großen Transaktionen, über",
         "first_seen": "2026-12-15T17:01:05.150545Z",
         "fingerprint": "15c4107d2167bf7208326602a4439a2e43bdf98d66951d56cd569e202e091d3d"
+      },
+      {
+        "id": "stepstone:1015213",
+        "source": "stepstone",
+        "title": "Rechtsanwaltsanwärter:in (m/w/d) Schwerpunkt Energie- und Umweltrecht",
+        "company": "Niederhuber & Partner Rechtsanwälte GmbH",
+        "location": "Wien",
+        "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerter-in-m-w-d-Schwerpunkt-Energie-und-Umweltrecht-Wien-Niederhuber-Partner-Rechtsanwaelte-GmbH--1015213-inline.html",
+        "salary": null,
+        "employment_type": "Home Office",
+        "published_at": "2026-12-23T12:02:01+01:00",
+        "department": "Schnelle Bewerbung, Home Office",
+        "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
+        "first_seen": "2026-11-11T14:07:40.140363Z",
+        "fingerprint": "2d36775489dccb1d7fd19145315932d9aa25dc72dfa77d2b3aaeb913a8a19c81"
       },
       {
         "id": "stepstone:934778",
