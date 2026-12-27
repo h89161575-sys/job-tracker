@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-26T22:23:27.182265Z",
+  "timestamp": "2026-12-27T01:53:05.166037Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
-        "last_success": "2026-12-26T22:23:27.182265Z",
+        "last_success": "2026-12-27T01:53:05.166037Z",
         "last_error": null,
         "count": 11
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-26T22:23:27.182265Z",
+        "last_success": "2026-12-27T01:53:05.166037Z",
         "last_error": null,
         "count": 1
       },
       "uniqa": {
         "label": "UNIQA",
         "last_success": "2026-12-26T22:23:27.182265Z",
-        "last_error": null,
+        "last_error": "UNIQA RSS error: URL error: timed out",
         "count": 4
       },
       "lawfinder": {
@@ -35,13 +35,13 @@
       },
       "karriere_at": {
         "label": "karriere.at",
-        "last_success": "2026-12-26T22:23:27.182265Z",
+        "last_success": "2026-12-27T01:53:05.166037Z",
         "last_error": null,
-        "count": 57
+        "count": 56
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-26T22:23:27.182265Z",
+        "last_success": "2026-12-27T01:53:05.166037Z",
         "last_error": null,
         "count": 32
       }
@@ -442,20 +442,6 @@
         "fingerprint": "54a5e0c53237c9e5a88159090ba5f42e09ebd2a725a708bcd29dc982f538a626"
       },
       {
-        "id": "karriere_at:7929476",
-        "source": "karriere_at",
-        "title": "Unternehmensjurist*in",
-        "company": "Stadt Wien – Wiener Wohnen Kundenservice GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/7929476",
-        "salary": "ab 52.000 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
-        "snippet": "Deine Aufgaben: Du bearbeitest rechtliche Sachverhalte selbstständig und lösungsorientiert und übernimmst dabei insbesondere arbeits- und zivilrechtliche Agenden sowie datenschutzrechtliche Themen. Mit deiner...",
-        "first_seen": "2026-12-21T09:40:43.042395Z",
-        "fingerprint": "50243ff2e96e56ffe4ee7dabd3e557a6b6ac1f895fee736a2890e4f6bb24cee4"
-      },
-      {
         "id": "karriere_at:10032139",
         "source": "karriere_at",
         "title": "Rechtsanwaltsanwärter*in (m/w/d) Corporate / M&A",
@@ -464,10 +450,24 @@
         "url": "https://www.karriere.at/jobs/10032139",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Rechtsberatung nationaler/internationaler Mandanten, Start-ups, Investoren, Private Clients, Stiftungen, M&A, Corporate Clients. Studium Rechtswissenschaften/Wirtschaftsrecht erforderlich. Ausgezeichnete Englischkenntnisse. Exzellente Entwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "37135800396763bdfcab6d56771b94ba7624428d221ca4ed42474565b473ca33"
+        "fingerprint": "5e6d578fba0732eec2c63bb638091dd14dd2d789f88a022db2426cb19d1847d0"
+      },
+      {
+        "id": "karriere_at:10039040",
+        "source": "karriere_at",
+        "title": "Legal Counsel",
+        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10039040",
+        "salary": "ab 50.000 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "vor 5 Tagen veröffentlicht",
+        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
+        "first_seen": "2026-11-12T18:25:54.746956Z",
+        "fingerprint": "7035cecc7fcf4b0e8b528e6c1136664a9613e14ccf09a9c1fc51a688d01992da"
       },
       {
         "id": "karriere_at:10042375",
@@ -478,10 +478,10 @@
         "url": "https://www.karriere.at/jobs/10042375",
         "salary": "ab 80.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Sie beraten als Compliance Officer und Datenschutzbeauftragter in Fragen zu Compliance und DSGVO, prüfen Werbematerialien und verhandeln Verträge. Vorausgesetzt werden fundierte Kenntnisse im Bereich Compliance und DSGVO. Sie arbeiten in einem globalen Biotechnologie-Unternehmen mit flachen Hierarchien.",
         "first_seen": "2026-12-17T14:29:10.220388Z",
-        "fingerprint": "35efd626a7607ce191573c7c008f4acc0515776e2d5e17772b6d4d9ee1d88112"
+        "fingerprint": "ef4d0e8ab3e06877fb4a3c5396bb0258d4afe27cff3e42303b9dcf0af27557c5"
       },
       {
         "id": "karriere_at:10043128",
@@ -498,20 +498,6 @@
         "fingerprint": "827e5c88783c1305b82de004ba9fee44870e0dd552959cf5ab205542da025787"
       },
       {
-        "id": "karriere_at:10039040",
-        "source": "karriere_at",
-        "title": "Legal Counsel",
-        "company": "\"RailNetEurope\" - Vereinigung zur Förderung des internationalen Verkehrs auf der Eisenbahninfrastruktur",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10039040",
-        "salary": "ab 50.000 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
-        "snippet": "Rechtliche Beratung bei EU-Projekten, Vergabeverfahren und Compliance. Erforderlich: Jurastudium aus DACH-Raum, 2 Jahre Berufserfahrung, gute Deutsch- und Englischkenntnisse. Möglichkeit zur Weiterentwicklung in Vergaberecht.",
-        "first_seen": "2026-11-12T18:25:54.746956Z",
-        "fingerprint": "bfcafcecbd3623b39d192373384b00c8e1fd293c7fa10793d751e7c239daa3ec"
-      },
-      {
         "id": "karriere_at:10039793",
         "source": "karriere_at",
         "title": "Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in",
@@ -520,10 +506,10 @@
         "url": "https://www.karriere.at/jobs/10039793",
         "salary": "ab 2.500 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Selbstständige Unterstützung von Jurist:innen bei Zivilverfahren, Aktenverwaltung in ADVOKAT, Fristenmanagement. Abgeschlossene Lehre zur:m Rechtskanzleiassistent:in oder Matura, Erfahrung mit WebERV und ADVOKAT. Hervorragende Weiterbildungsmöglichkeiten.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "12a827fb216edd770eb5d123f319f8304a905d49aa63e3ce20e81150be01b6a5"
+        "fingerprint": "50ba66bec9a007b187644e27f8989d086f210b4df3590a12f86844f721f99dfa"
       },
       {
         "id": "karriere_at:10040987",
@@ -534,24 +520,10 @@
         "url": "https://www.karriere.at/jobs/10040987",
         "salary": "ab 4.000 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
+        "published_at": "vor 3 Tagen veröffentlicht",
         "snippet": "Bearbeitung zivilrechtlicher und gesellschaftsrechtlicher Sachverhalte, Aufbereitung von Rechtsgutachten. Abgeschlossenes Studium der Rechtswissenschaften oder Wirtschaftsrecht ist Voraussetzung. Ausgezeichnete Englischkenntnisse sind erforderlich. Bietet Mitarbeit an internationalen Projekten.",
         "first_seen": "2026-12-03T03:18:05.490151Z",
-        "fingerprint": "e543d42a9b76f872990474e8d22d246848443e510a2401acfeb358921e1423d3"
-      },
-      {
-        "id": "karriere_at:10037352",
-        "source": "karriere_at",
-        "title": "Schadenreferent / Jurist (m/w/d) im Versicherungsinnendienst",
-        "company": "T. Knoblich Versicherungsmakler GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10037352",
-        "salary": "ab 50.400 € jährlich",
-        "employment_type": "Vollzeit",
-        "published_at": "vor 2 Tagen veröffentlicht",
-        "snippet": "Eigenständige Bearbeitung von Schadenfällen, Prüfung von Versicherungsbedingungen und Kommunikation mit Beteiligten. Abgeschlossene Ausbildung im Versicherungsbereich oder Studium der Rechtswissenschaften erforderlich. Einsatz und Weiterentwicklung versicherungsfachlicher Kenntnisse.",
-        "first_seen": "2026-10-28T14:28:22.685663Z",
-        "fingerprint": "d1104e2a5cde9c05e5034c74433c11301b68ab8dee9329bfa9cfcd7aa0aa7e56"
+        "fingerprint": "03659c5e44f898d834add3afaf122e22db9311d1d7aec8b7adb4f171a710248c"
       },
       {
         "id": "karriere_at:10038473",
@@ -562,10 +534,10 @@
         "url": "https://www.karriere.at/jobs/10038473",
         "salary": "ab 55.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Beratung nationaler/internationaler Mandanten in Zivil- und Unternehmensrecht, Analyse von Chancen/Risiken, Erstellung von Gutachten. 2-4 Jahre Berufserfahrung im Bereich Dispute Resolution erforderlich. Flexible Arbeitszeiten und Homeoffice.",
         "first_seen": "2026-11-14T23:10:25.961169Z",
-        "fingerprint": "bc8a6e39a2a63eb77dd778ed075a78c13271af43678b02a9e24b521dc82e7d60"
+        "fingerprint": "76a423293f238cb2ad4ccd9fee5f99945147c058d1d64c8362ebf4941c6c2e09"
       },
       {
         "id": "karriere_at:10038424",
@@ -576,10 +548,10 @@
         "url": "https://www.karriere.at/jobs/10038424",
         "salary": "ab 60.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 4 Tagen veröffentlicht",
+        "published_at": "vor 5 Tagen veröffentlicht",
         "snippet": "Bearbeitung von Themen im Energierecht, Konsumentenschutz und Vertragsrecht. Verfahrensführung und Erstellung von Schriftsätzen. Abgeschlossenes Studium der Rechtswissenschaften mit mindestens 3 Jahren Berufserfahrung. Fließende Englischkenntnisse. Weiterentwicklungsmöglichkeiten.",
         "first_seen": "2026-11-09T10:26:39.142279Z",
-        "fingerprint": "7e344f7d9d83dcd85229b1aa85aa53b664716f295edeba581ce372e86199f7a0"
+        "fingerprint": "2ad55e2ed068cbc0b728bb244559071320218db36bf0cb31c89c4f3d2725825d"
       },
       {
         "id": "karriere_at:10040981",
@@ -590,10 +562,10 @@
         "url": "https://www.karriere.at/jobs/10040981",
         "salary": "ab 3.104 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 5 Tagen veröffentlicht",
+        "published_at": "vor 6 Tagen veröffentlicht",
         "snippet": "Unterstützung des Aufbaus und der Qualitätssicherung der verwaltungsrechtlichen Wissensbasis. Aktive Kundengewinnung und Betreuung von Pilotgemeinden. Sehr gute Deutschkenntnisse sind erforderlich. Direkter Einfluss auf die Produktentwicklung ist ein Vorteil.",
         "first_seen": "2026-12-03T03:18:05.490151Z",
-        "fingerprint": "b860257afd50498bbf8f022ab48d4b586c6bcce9a272591fd9b87f4accca77cc"
+        "fingerprint": "36e2c5667c11f8f5de0c1a17379c08cd8a1a051f0d467cffbc5f7abdfda10eb1"
       },
       {
         "id": "karriere_at:10040612",
@@ -604,10 +576,10 @@
         "url": "https://www.karriere.at/jobs/10040612",
         "salary": "4.000 € – 5.200 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 6 Tagen veröffentlicht",
+        "published_at": "vor 7 Tagen veröffentlicht",
         "snippet": "Juristische Betreuung nationaler und internationaler M&A-Transaktionen. Mindestens zwei Jahre Berufserfahrung als Rechtsanwaltsanwärter:in in einer Rechtsanwaltskanzlei, idealerweise in Corporate/M&A. Sehr gute Englischkenntnisse.",
         "first_seen": "2026-12-04T04:35:45.269545Z",
-        "fingerprint": "bb1c8220f30f14cb16920f2fee72094b2bc1911b1c36d6e72b2a6a6570de8a42"
+        "fingerprint": "1900e7b5e4e93494b93afa514e9fbb991eceddb35383533cfc42cf2542a0be70"
       },
       {
         "id": "karriere_at:7905509",
@@ -688,10 +660,10 @@
         "url": "https://www.karriere.at/jobs/7929092",
         "salary": "ab 62.664 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "We deliver for Insurance, we deliver for sure. Wir sind die twinformatics. Wir machen Software und Systembetrieb für über 25.000 Anwender:innen der Vienna Insurance Group...",
         "first_seen": "2026-12-18T15:17:11.059814Z",
-        "fingerprint": "03d491cb30e8e7a70dcd544181f5b28da43e11fb7f92b4b226a1182635e15db5"
+        "fingerprint": "eec52c8326eb424a188a016454631532a4923997a054ebb9f71c522e0ead4f9c"
       },
       {
         "id": "karriere_at:7925981",
@@ -702,10 +674,10 @@
         "url": "https://www.karriere.at/jobs/7925981",
         "salary": "ab 53.003,91 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Jetzt bewerben Jurist:in Arbeitsrecht Prozessführung, ÖBB-BCC GmbH Wien-Leopoldstadt, Wien, Österreich, Normalarbeitszeit Gleitzeit, 38,5 Std. req26448 Wir möchten...",
         "first_seen": "2026-12-16T07:59:44.814539Z",
-        "fingerprint": "f16bcf3b2730e4f9570f23535a0f80efce638ca7f5b38528cc37bb04b9bbe750"
+        "fingerprint": "3b358bf37d85be66ea0e89f164444c0771868d64785f910a15f7520682ce4310"
       },
       {
         "id": "karriere_at:7891123",
@@ -716,10 +688,10 @@
         "url": "https://www.karriere.at/jobs/7891123",
         "salary": "ab 51.358 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Jurist:in für Compliance & Regulatorik im Vertrieb (m/w/d) Region Ost, West oder Süd Als eine der führenden Versicherungen wissen wir, dass wir gemeinsam mehr bewegen...",
         "first_seen": "2026-10-09T13:08:22.056428Z",
-        "fingerprint": "bbb5157b217f8d6189ecc4b5897094ae271e1100da690a02f4ab76c0d4ffbe48"
+        "fingerprint": "77a068922cb6906bf71c50ada0dce2f3126dc5455c14fca1a80510c61309892b"
       },
       {
         "id": "karriere_at:7928279",
@@ -730,10 +702,10 @@
         "url": "https://www.karriere.at/jobs/7928279",
         "salary": "ab 66.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Ihre Aufgaben: Gesetzesbegutachtungen und Verfassen von Stellungnahmen, Bearbeitung von Mitgliederanfragen, insbesondere zum WAG2018, ZaDiG 2018, FM-GwG sowie zur MiCA-VO und GewO Betreuung inkl. Protokollführung...",
         "first_seen": "2026-12-17T19:16:30.934989Z",
-        "fingerprint": "8cd3ba0f57eca6a0f0ab7294c03d0c87e79d5b5436bd8b66fe03fa34df826ead"
+        "fingerprint": "8820fbdde14343e4aa912a55cff30bf1053412e4124ee998a9e503f06e2a0493"
       },
       {
         "id": "karriere_at:7902469",
@@ -744,10 +716,10 @@
         "url": "https://www.karriere.at/jobs/7902469",
         "salary": null,
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Make your way to the top. Rechtsanwalt Kartell-/ Wettbewerbs-/ Beihilferecht (m/w/d) Location: Wien Position: Vollzeit, ab sofort Compensation: Leistungsabhängiges Honorar entsprechend...",
         "first_seen": "2026-10-30T14:29:28.134607Z",
-        "fingerprint": "182f1d3f9435b1bbcfa911f8011a8a68544150596c27333472202aaa5a4fa753"
+        "fingerprint": "329b67c745d5e52e867862f24dc0107cf12b69ae1cce3c8f095f006dbb7166e3"
       },
       {
         "id": "karriere_at:7868509",
@@ -758,10 +730,10 @@
         "url": "https://www.karriere.at/jobs/7868509",
         "salary": "ab 3.500 € monatlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Ihre Aufgaben: Direkter Mandantenkontakt, spannende Projekte und ein Team, das Zusammenarbeit, Eigenverantwortung und Weiterentwicklung großschreibt. Zur Verstärkung unseres Teams suchen wir ab...",
         "first_seen": "2026-09-01T10:17:24.367617Z",
-        "fingerprint": "a956f8fcc8949475a7aba62db5b21826bf8c7c0d763d6fede5515df4ff41257e"
+        "fingerprint": "572f1204bdf0fdaf55d958c07fac1d4f34293716392867862acc073096acd092"
       },
       {
         "id": "karriere_at:7932662",
@@ -846,6 +818,20 @@
         "snippet": "Make your way to the top. Rechtsanwaltsanwärter IP & TMT (m/w/d) Location: Wien Position: Vollzeit, ab sofort Compensation: EUR 3.800,- brutto (All-in-Gehalt) Apply Now! Wir suchen...",
         "first_seen": "2026-12-03T03:18:05.490151Z",
         "fingerprint": "d6501df4062faa528d74daab989459c1c9fce508e446feb7a302b5ff3147331e"
+      },
+      {
+        "id": "karriere_at:7929476",
+        "source": "karriere_at",
+        "title": "Unternehmensjurist*in",
+        "company": "Stadt Wien – Wiener Wohnen Kundenservice GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/7929476",
+        "salary": "ab 52.000 € jährlich",
+        "employment_type": "Vollzeit",
+        "published_at": "vor 5 Tagen veröffentlicht",
+        "snippet": "Deine Aufgaben: Du bearbeitest rechtliche Sachverhalte selbstständig und lösungsorientiert und übernimmst dabei insbesondere arbeits- und zivilrechtliche Agenden sowie datenschutzrechtliche Themen. Mit deiner...",
+        "first_seen": "2026-12-21T09:40:43.042395Z",
+        "fingerprint": "50243ff2e96e56ffe4ee7dabd3e557a6b6ac1f895fee736a2890e4f6bb24cee4"
       },
       {
         "id": "karriere_at:7859012",
@@ -982,10 +968,10 @@
         "url": "https://www.karriere.at/jobs/7926494",
         "salary": "ab 52.080 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Ihre Aufgaben: Gezielte Aus- und Weiterbildung durch interne und externe Fachseminare (fachlich, Soft Skills) Flexibilität hinsichtlich der Arbeitszeiten, Zahlreiche Benefits, Social Events und ein umfangreiches...",
         "first_seen": "2026-12-16T07:59:44.814539Z",
-        "fingerprint": "cb748dec6859971f6357812750e3fede598347df172759975983256c9f186c28"
+        "fingerprint": "825542be75343b5c52df49d82b9f08d200d734f1594f1c5f49aa4687a46f65e1"
       },
       {
         "id": "karriere_at:7892911",
@@ -996,10 +982,10 @@
         "url": "https://www.karriere.at/jobs/7892911",
         "salary": "ab 5.400 € monatlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "Heute veröffentlicht",
+        "published_at": "Gestern veröffentlicht",
         "snippet": "Manager:in Tax, Fokus Energie- & Umweltsteuern (m/w/d) ...mehr über diesen Bereich findest du hier! GREAT, WENN DICH DIESE AUFGABEN FREUEN: Laufende betriebswirtschaftliche und...",
         "first_seen": "2026-10-12T09:42:46.046073Z",
-        "fingerprint": "d459b32e8099047c4b0d468af8e55b247f7e4f42023ae9c4d884a5358b5269fe"
+        "fingerprint": "595bdff9f43f9891f0b7235d82051d2a865c08b008d2679cf0642d9b9a025811"
       },
       {
         "id": "karriere_at:7860784",
@@ -1010,10 +996,10 @@
         "url": "https://www.karriere.at/jobs/7860784",
         "salary": "ab 43.400 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Deine Aufgaben: Verantwortlichkeiten, Entwicklung ganzheitlicher Lösungen an der Schnittstelle von Recht, Wirtschaft und Strategie im internationalen Steuerumfeld, Erstellung fundierter Stellungnahmen, Gutachten...",
         "first_seen": "2026-08-17T07:12:25.718640Z",
-        "fingerprint": "a4c71b691fd9a30c396c25ca2eddc9abc75d4a7f815f70ab1fe9a8b5c822e0b8"
+        "fingerprint": "05b994a36fee7ea8d5826f0530cf3efc36571013426f5e33bc9382c8aa538a94"
       },
       {
         "id": "karriere_at:7816376",
@@ -1024,10 +1010,10 @@
         "url": "https://www.karriere.at/jobs/7816376",
         "salary": "ab 49.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "Gestern veröffentlicht",
+        "published_at": "vor 1 Tagen veröffentlicht",
         "snippet": "Associate Manager (all genders) Audit mit Fokus Private & Midmarket Wien, Wien, Österreich Vollzeit Jetzt bewerben Unternehmensbeschreibung Deloitte Österreich ist der führende...",
         "first_seen": "2026-06-18T12:19:34.302256Z",
-        "fingerprint": "84488f968b21ced5b39eedbc33438a365bd1cab13f4b7eff6947ddc7729a6cba"
+        "fingerprint": "f979009dfad49bbebaf3d85c99f6dcb66cae815807b2397fbce4c67216f295fb"
       },
       {
         "id": "karriere_at:7932230",
