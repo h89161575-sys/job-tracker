@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-31T11:51:27.386505Z",
+  "timestamp": "2026-12-31T19:25:07.386728Z",
   "data": {
     "schema_version": 3,
     "sources": {
       "jusjobs": {
         "label": "JusJobs",
-        "last_success": "2026-12-31T11:51:27.386505Z",
+        "last_success": "2026-12-31T19:25:07.386728Z",
         "last_error": null,
-        "count": 12
+        "count": 11
       },
       "erste_bank": {
         "label": "Erste Bank / Sparkasse",
-        "last_success": "2026-12-31T11:51:27.386505Z",
+        "last_success": "2026-12-31T19:25:07.386728Z",
         "last_error": null,
         "count": 2
       },
       "uniqa": {
         "label": "UNIQA",
-        "last_success": "2026-12-31T11:51:27.386505Z",
+        "last_success": "2026-12-31T19:25:07.386728Z",
         "last_error": null,
         "count": 4
       },
@@ -35,13 +35,13 @@
       },
       "karriere_at": {
         "label": "karriere.at",
-        "last_success": "2026-12-31T11:51:27.386505Z",
+        "last_success": "2026-12-31T19:25:07.386728Z",
         "last_error": null,
         "count": 58
       },
       "stepstone": {
         "label": "StepStone",
-        "last_success": "2026-12-31T11:51:27.386505Z",
+        "last_success": "2026-12-31T19:25:07.386728Z",
         "last_error": null,
         "count": 31
       }
@@ -137,19 +137,6 @@
         "snippet": "Juristische Hauptreferent/in für IKT-Vertragsgestaltung, Lizenzrecht, Vertrags- und Assetmanagement im Bundesministerium für Inneres in Wien.",
         "first_seen": "2026-12-13T01:31:38.837605Z",
         "fingerprint": "d1acc02adad281284cc8bcb46b22257226909e3ff924f46e790fff7346190127"
-      },
-      {
-        "id": "jusjobs:1871451",
-        "source": "jusjobs",
-        "title": "Gruppenleiter:in RSG Betrug",
-        "company": "UNIQA Insurance Group AG",
-        "location": "Wien",
-        "url": "https://www.jusjobs.at/job/1871451",
-        "salary": "€ 4.314",
-        "employment_type": "Vollzeit",
-        "snippet": "Wir erwarten uns: Erfolgreich abgeschlossenes Studium der Rechtswissenschaften Einschlägige Erfahrung und Fachkenntnisse des Versicherungswesens sowie in der Schadenbearbeitung…",
-        "first_seen": "2026-12-29T01:01:14.682658Z",
-        "fingerprint": "9958c77d7b3142fe1b613b2bd7b2840b10e3980b77541b8efe6032d8dec59e97"
       },
       {
         "id": "jusjobs:2129339",
@@ -468,6 +455,20 @@
         "fingerprint": "54a5e0c53237c9e5a88159090ba5f42e09ebd2a725a708bcd29dc982f538a626"
       },
       {
+        "id": "karriere_at:10040987",
+        "source": "karriere_at",
+        "title": "Rechtsanwaltsanwärter*in (m/w/d) Banking & Finance",
+        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
+        "location": "Wien",
+        "url": "https://www.karriere.at/jobs/10040987",
+        "salary": "ab 4.000 € monatlich",
+        "employment_type": "Vollzeit",
+        "published_at": "Heute veröffentlicht",
+        "snippet": "Bearbeitung zivilrechtlicher und gesellschaftsrechtlicher Sachverhalte, Aufbereitung von Rechtsgutachten. Abgeschlossenes Studium der Rechtswissenschaften oder Wirtschaftsrecht ist Voraussetzung. Ausgezeichnete Englischkenntnisse sind erforderlich. Bietet Mitarbeit an internationalen Projekten.",
+        "first_seen": "2026-12-03T03:18:05.490151Z",
+        "fingerprint": "5156444d65fd21fbcf48550ab63530c6507e2d434111148f03de016192b90e83"
+      },
+      {
         "id": "karriere_at:7929092",
         "source": "karriere_at",
         "title": "IT-Jurist (all genders)",
@@ -494,20 +495,6 @@
         "snippet": "Jurist:in Spezialgebiet: Insolvenz/Verwertung oder Betreibung, Linz, Salzburg oder Wien, Vollzeit, ab sofort ÜBER UNS Als stärkste Regionalbank Österreichs setzt die...",
         "first_seen": "2026-10-13T16:24:15.690471Z",
         "fingerprint": "635f7bf6e8b16008763b2e0b5cd0e8432114fdd0a33e62a8bec48460f1f67203"
-      },
-      {
-        "id": "karriere_at:10040987",
-        "source": "karriere_at",
-        "title": "Rechtsanwaltsanwärter*in (m/w/d) Banking & Finance",
-        "company": "BINDER GRÖSSWANG Rechtsanwälte GmbH",
-        "location": "Wien",
-        "url": "https://www.karriere.at/jobs/10040987",
-        "salary": "ab 4.000 € monatlich",
-        "employment_type": "Vollzeit",
-        "published_at": "Heute veröffentlicht",
-        "snippet": "Bearbeitung zivilrechtlicher und gesellschaftsrechtlicher Sachverhalte, Aufbereitung von Rechtsgutachten. Abgeschlossenes Studium der Rechtswissenschaften oder Wirtschaftsrecht ist Voraussetzung. Ausgezeichnete Englischkenntnisse sind erforderlich. Bietet Mitarbeit an internationalen Projekten.",
-        "first_seen": "2026-12-03T03:18:05.490151Z",
-        "fingerprint": "5156444d65fd21fbcf48550ab63530c6507e2d434111148f03de016192b90e83"
       },
       {
         "id": "karriere_at:10039793",
@@ -952,10 +939,10 @@
         "url": "https://www.karriere.at/jobs/7932662",
         "salary": "ab 52.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "23.12.2026",
         "snippet": "Ihre Aufgaben: Vertretung der rechtspolitischen Interessen der in der Bundesgremialgruppe II betreuten Branchen gegenüber Gesetzgeber, Behörden und Interessenvertretungen, mit Schwerpunkt auf dem Bundesgremium...",
         "first_seen": "2026-12-23T15:44:13.441345Z",
-        "fingerprint": "7de20321decbca77984554687bf7f1241b44806cf41ebcbcc2b948b593cd35a9"
+        "fingerprint": "00d03d360450ab6fc7b23cb0c4e358608389147141de5475dbf7acd40c15f47b"
       },
       {
         "id": "karriere_at:7932659",
@@ -966,10 +953,10 @@
         "url": "https://www.karriere.at/jobs/7932659",
         "salary": "ab 52.000 € jährlich",
         "employment_type": "Vollzeit, Teilzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "23.12.2026",
         "snippet": "Ihre Aufgaben: Juristische Betreuung und fachliche Unterstützung mehrerer Bundesgremialgruppen sowie ihrer Funktionär:innen, Analyse nationaler und europäischer Gesetzesinitiativen, insbesondere in den Bereichen...",
         "first_seen": "2026-12-23T15:44:13.441345Z",
-        "fingerprint": "5eaa2724909e71e6165fcec2b744908d8672a0ef1cd1cade70872b61073871e6"
+        "fingerprint": "330b91c66024bba566a791dcdddfffc7ea5e329adf78fa738f917df5eeb929ce"
       },
       {
         "id": "karriere_at:7932236",
@@ -980,10 +967,10 @@
         "url": "https://www.karriere.at/jobs/7932236",
         "salary": "ab 66.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "23.12.2026",
         "snippet": "Ihre Aufgaben: Sie vertreten die Brancheninteressen gegenüber Gesetzgeber, Behörden und Interessenvertretungen auf nationaler und europäischer Ebene, Sie analysieren Gesetzesinitiativen, erarbeiten Stellungnahmen...",
         "first_seen": "2026-12-23T15:44:13.441345Z",
-        "fingerprint": "031842a55193641d39472eba7d186c5159ed925b779eeda6e7af122651847ae5"
+        "fingerprint": "511147c2b9dd5b62b50217954c4eae839693a599a27253a2143a19e0f551d330"
       },
       {
         "id": "karriere_at:7923992",
@@ -1260,10 +1247,10 @@
         "url": "https://www.karriere.at/jobs/7932230",
         "salary": "ab 52.000 € jährlich",
         "employment_type": "Vollzeit",
-        "published_at": "vor 7 Tagen veröffentlicht",
+        "published_at": "23.12.2026",
         "snippet": "Ihre Aufgaben: Interessenvertretung des österreichischen Agrarhandels auf nationaler und EU-Ebene (gegenüber Gesetzgeber, Behörden und Stakeholdern) Analyse von Gesetzesinitiativen sowie Mitwirkung an Stellungnahmen...",
         "first_seen": "2026-12-23T15:44:13.441345Z",
-        "fingerprint": "2d6253b24ee7baf723411556f63ffdb570941058282e23ca61415f752a8509ba"
+        "fingerprint": "fe169b9338af1f9d11719ccbddead34ea543a024e0c8a879b84a5c872223cbfc"
       },
       {
         "id": "stepstone:1022434",
@@ -1289,11 +1276,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Jurist-m-w-d-Wien-ISG-Personalmanagement-GmbH--1020614-inline.html",
         "salary": null,
         "employment_type": "Vollzeit",
-        "published_at": "2026-12-29T00:40:22+01:00",
+        "published_at": "2026-12-29T07:12:21+01:00",
         "department": null,
         "snippet": "Jurist (m/w/d) Arbeitsrecht | Vertragsrecht | Kinder- und JugendrechtWien/Vollzeit Das August Aichhorn Haus engagiert sich für die Betreuung, Begleitung und Förderung von Kindern und Jugendlichen in herausfordernden Lebenssituationen und leistet damit einen wertvollen gesellschaftlichen",
         "first_seen": "2026-12-14T23:27:48.755168Z",
-        "fingerprint": "6c89308b57b34f3ad1fd31422e43b1217fc09c38afba846fbb263b6a19c20d20"
+        "fingerprint": "80349d27b6a171bd51813c22f2df229a8a6b3c26228cb503ab508526a0fcbf1c"
       },
       {
         "id": "stepstone:1015508",
@@ -1319,11 +1306,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerter-in-Corporate-MA-d-f-m-Wien-Fellner-Wratzfeld-Partner-Rechtsanwaelte--976441-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-28T00:16:51+01:00",
+        "published_at": "2026-12-28T00:55:00+01:00",
         "department": "Home Office",
         "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
-        "fingerprint": "f54f79c5bcfb7016a73b1be9dc55bc3df6d20e9279cfdd47e1f388cf6fa0f13b"
+        "fingerprint": "c13147a167df661cd171dc73b73c48bf18b71fcf8e36e32dfef50836f7db779d"
       },
       {
         "id": "stepstone:1020745",
@@ -1364,11 +1351,26 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaelt-in-Dispute-Resolution-Litigation-d-f-m-Wien-Fellner-Wratzfeld-Partner-Rechtsanwaelte--929613-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-22T00:41:00+01:00",
+        "published_at": "2026-12-22T00:36:20+01:00",
         "department": "Home Office",
         "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
-        "fingerprint": "f8571b65c8b0fcfeaf39186244b97e55c5d440950079b19035f3084224606a24"
+        "fingerprint": "b0f69c8be2e9898b57c3ba493a68e1926b2367dcffca7fc5fe72008bbbefc528"
+      },
+      {
+        "id": "stepstone:1022543",
+        "source": "stepstone",
+        "title": "Rechtsanwaltsanwärterin (m/w/d)",
+        "company": "Schiefer Rechtsanwälte GmbH",
+        "location": "Wien",
+        "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerterin-m-w-d-Wien-Schiefer-Rechtsanwaelte-GmbH--1022543-inline.html",
+        "salary": null,
+        "employment_type": null,
+        "published_at": "2026-12-30T15:52:42+01:00",
+        "department": null,
+        "snippet": "„Vergaberecht neu denken“ ist unser Versprechen. Du möchtest zu den besten Rechtsanwaltsanwärter:innen Österreichs zählen? Wir bieten die Bühne und die Chance deine Vision umzusetzen. Schiefer Rechtsanwälte definieren, entwickeln und begleiten Vergabeprozesse von der ersten Idee bis zum erfolgreiche",
+        "first_seen": "2026-12-30T23:31:08.186824Z",
+        "fingerprint": "da795b78920cd2437ae1160e891d7fbc0043e24db43d06b061b4d7bba1f38258"
       },
       {
         "id": "stepstone:1015213",
@@ -1386,19 +1388,19 @@
         "fingerprint": "0d2e2fc56651fee7ee89a4debbc55709fbc38fd92e6bb5aae07bb92170559809"
       },
       {
-        "id": "stepstone:1022543",
+        "id": "stepstone:1015493",
         "source": "stepstone",
-        "title": "Rechtsanwaltsanwärterin (m/w/d)",
-        "company": "Schiefer Rechtsanwälte GmbH",
+        "title": "Anwalt/Anwältin oder Konzipient:in mit RAP Zivilrecht mit Fokus auf Energieprojekte (m/w/d)",
+        "company": "Niederhuber & Partner Rechtsanwälte GmbH",
         "location": "Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerterin-m-w-d-Wien-Schiefer-Rechtsanwaelte-GmbH--1022543-inline.html",
+        "url": "https://www.stepstone.at/stellenangebote--Anwalt-Anwaeltin-oder-Konzipient-in-mit-RAP-Zivilrecht-mit-Fokus-auf-Energieprojekte-m-w-d-Wien-Niederhuber-Partner-Rechtsanwaelte-GmbH--1015493-inline.html",
         "salary": null,
         "employment_type": null,
-        "published_at": "2026-12-30T08:35:31+01:00",
-        "department": null,
-        "snippet": "„Vergaberecht neu denken“ ist unser Versprechen. Du möchtest zu den besten Rechtsanwaltsanwärter:innen Österreichs zählen? Wir bieten die Bühne und die Chance deine Vision umzusetzen. Schiefer Rechtsanwälte definieren, entwickeln und begleiten Vergabeprozesse von der ersten Idee bis zum erfolgreiche",
-        "first_seen": "2026-12-30T23:31:08.186824Z",
-        "fingerprint": "28b21f23de646fcd092d59bd3865664f4ff38e9e8e1318d222fa520f7507ae8c"
+        "published_at": "2026-12-31T12:02:03+01:00",
+        "department": "Schnelle Bewerbung",
+        "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
+        "first_seen": "2026-11-12T18:26:01.408325Z",
+        "fingerprint": "a43c5021781d0a6e785b91fe8e2cf3e90bb64c6b8a9252787591ef1a43270f40"
       },
       {
         "id": "stepstone:1013777",
@@ -1454,11 +1456,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaelt-in-Corporate-Restructuring-d-f-m-Wien-Fellner-Wratzfeld-Partner-Rechtsanwaelte--934778-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-23T00:36:29+01:00",
+        "published_at": "2026-12-23T00:16:50+01:00",
         "department": "Home Office",
         "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
-        "fingerprint": "5e3435d743ca94cfb902dcd5bff7d591eb06953e6d16d4c1424a31c38f0ea7d9"
+        "fingerprint": "841fdeabef74185e8c35a592afb58259aba2138e5090fc01b81548dbc28123da"
       },
       {
         "id": "stepstone:934776",
@@ -1469,26 +1471,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerter-in-Restrukturierung-d-f-m-Wien-Fellner-Wratzfeld-Partner-Rechtsanwaelte--934776-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-23T00:39:20+01:00",
+        "published_at": "2026-12-23T00:29:15+01:00",
         "department": "Home Office",
         "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
-        "fingerprint": "b8d651828fea7629d60c1f3940d8105c6b468536c6d3b052094b20342e325a2c"
-      },
-      {
-        "id": "stepstone:1015493",
-        "source": "stepstone",
-        "title": "Anwalt/Anwältin oder Konzipient:in mit RAP Zivilrecht mit Fokus auf Energieprojekte (m/w/d)",
-        "company": "Niederhuber & Partner Rechtsanwälte GmbH",
-        "location": "Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Anwalt-Anwaeltin-oder-Konzipient-in-mit-RAP-Zivilrecht-mit-Fokus-auf-Energieprojekte-m-w-d-Wien-Niederhuber-Partner-Rechtsanwaelte-GmbH--1015493-inline.html",
-        "salary": null,
-        "employment_type": null,
-        "published_at": "2026-12-24T12:02:02+01:00",
-        "department": "Schnelle Bewerbung",
-        "snippet": "Wir sind eine der führenden Kanzleien für öffentliches Wirtschaftsrecht in Österreich mit Standorten in Wien, Salzburg und Graz. Schwerpunktmäßig arbeiten wir bei NHP an der Ermöglichung von Projekten und Großvorhaben in den Bereichen Energie, Kreislaufwirtschaft, Industrie, Infrastruktur und Verkeh",
-        "first_seen": "2026-11-12T18:26:01.408325Z",
-        "fingerprint": "9459cbb980078cf687ec25e6e9371b9c413cd8b43abba3a2c95681fbf5f0248c"
+        "fingerprint": "cc989658c6b8247b8d03884dbf7f48e92b85f78f4f628cdd25055145bc191a42"
       },
       {
         "id": "stepstone:945281",
@@ -1499,11 +1486,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaltsanwaerter-in-Real-Estate-Transactions-d-f-m-Wien-Fellner-Wratzfeld-Partner-Rechtsanwaelte--945281-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-22T00:21:09+01:00",
+        "published_at": "2026-12-22T00:00:48+01:00",
         "department": "Home Office",
         "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit run",
         "first_seen": "2026-07-04T08:13:32.144750Z",
-        "fingerprint": "7f0ea20f4f83b6230798271c2f3755cb280bcd6639af1caa8ae653f756dcbf08"
+        "fingerprint": "dece527f7b6da47164aba7b2994a08912c17722c684ed8a750cff4e0dfc6517c"
       },
       {
         "id": "stepstone:1014036",
@@ -1544,11 +1531,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaeltin-Rechtsanwalt-Baurecht-Vienna-Schiefer-Rechtsanwaelte-GmbH--1017983-inline.html",
         "salary": null,
         "employment_type": null,
-        "published_at": "2026-12-26T13:30:55+01:00",
+        "published_at": "2026-12-26T04:10:46+01:00",
         "department": "Schnelle Bewerbung",
         "snippet": "Schiefer Rechtsanwälte sucht einen Mitgestalter. Die Zukunft wird gebaut. Von Menschen, Unternehmen und Projekten, die neue Maßstäbe setzen. Bei Schiefer Rechtsanwälte beraten wir Mandanten dort, wo Recht, Wirtschaft und Realisierung zusammenkommen. Wir begleiten anspruchsvolle Bau- und Immobilie",
         "first_seen": "2026-11-26T20:18:36.022214Z",
-        "fingerprint": "069a6d1d4b7f3879f88ad54a015e3adb558f7fe86a92b913eeb8cf21a7d35a35"
+        "fingerprint": "bcdbe013b71d593fd183c47d9b87e1157a36a57d60a50ba5d370a6189daadc47"
       },
       {
         "id": "stepstone:1017984",
@@ -1559,11 +1546,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Rechtsanwaeltin-Rechtsanwalt-IT-Recht-Vienna-Schiefer-Rechtsanwaelte-GmbH--1017984-inline.html",
         "salary": null,
         "employment_type": "Vollzeit",
-        "published_at": "2026-12-26T05:13:01+01:00",
+        "published_at": "2026-12-26T02:13:55+01:00",
         "department": "Schnelle Bewerbung",
         "snippet": "Think new. Recht neu denken. Wien I Vollzeit I sofort Schiefer Rechtsanwälte sucht Verstärkung. Die digitale Welt verändert sich – und mit ihr die Fragen, die Unternehmen heute rechtlich bewegen. Bei Schiefer Rechtsanwälte denken wir Recht neu: Wir verbinden juristische Präzision mit technologischem",
         "first_seen": "2026-11-26T20:18:36.022214Z",
-        "fingerprint": "0735b5748ffac9a1b41bf603868e7ffb0ba8efba213fbd84261981c44f9788e9"
+        "fingerprint": "2990d52ca080b387e414a8a9f47f32a2f88ee5c37d8413c8415357d9829f89e1"
       },
       {
         "id": "stepstone:1020738",
@@ -1574,11 +1561,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Senior-Associate-Rechtsanwalt-m-w-d-Flug-Transport-und-Reiserecht-Wien-Vogeler-Rechtsanwaelte-Partnerschaft-mbB--1020738-inline.html",
         "salary": null,
         "employment_type": null,
-        "published_at": "2026-12-30T06:07:26+01:00",
+        "published_at": "2026-12-30T04:27:08+01:00",
         "department": "Schnelle Bewerbung",
         "snippet": "Zur Verstärkung unseres wachsenden Teams in Österreich suchen wir einen erfahrenen Rechtsanwalt (m/w/d), der uns auf Basis einer freien Mitarbeit unterstützt.",
         "first_seen": "2026-12-15T17:01:05.150545Z",
-        "fingerprint": "5a95a839fb06d6ba7459d3a13709dc2a895e3f616599acede68577f1f8ad5231"
+        "fingerprint": "53f4d1309d260773891b049d10b40d886951dbf833f3ecbc95fc90eab482257c"
       },
       {
         "id": "stepstone:1018367",
@@ -1589,11 +1576,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Advocacy-Communications-Officer-w-m-d-Vienna-LIGHT-FOR-THE-WORLD--1018367-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-29T00:47:11+01:00",
+        "published_at": "2026-12-29T08:57:19+01:00",
         "department": "Schnelle Bewerbung, Home Office",
         "snippet": "Bei Licht für die Welt glauben wir an eine Welt, in der Menschen mit Behinderungen und Augenerkrankungen ihre Rechte auf Gesundheit, Bildung, Arbeit und Schutz in Notfällen voll ausüben können. In Zusammenarbeit mit Partner*innen treiben wir nachhaltigen Wandel voran, um Menschen mit Behinderungen z",
         "first_seen": "2026-11-29T08:53:42.629553Z",
-        "fingerprint": "529da8eeecd48b2ea5197c3b3c00360cf96b5f2e97cc446c0a7fb9d067f317a6"
+        "fingerprint": "8aade3edadbe762fb39b275581b43f0b2040da927fc6f17d1c7b304ceffcb844"
       },
       {
         "id": "stepstone:1004972",
@@ -1604,11 +1591,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Senior-Legal-Counsel-Technology-AI-IT-Law-m-w-x-Wien-BearingPoint-GmbH--1004972-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-25T00:22:13+01:00",
+        "published_at": "2026-12-25T00:17:44+01:00",
         "department": "Home Office",
         "snippet": "BearingPoint ist eine unabhängige Management- und Technologieberatung mit europäischen Wurzeln und globaler Reichweite, die Unternehmen mithilfe moderner Technologien transformiert. Wir unterstützen Unternehmen bei der Transformation, indem wir fundiertes Branchenwissen mit starken Kompetenzen in St",
         "first_seen": "2026-09-15T15:05:35.409732Z",
-        "fingerprint": "d812b04e3659ae39d28c2793421ceda8e32849edf3db694d962d46f56c6bb70f"
+        "fingerprint": "2b9662e12bea66235c485ad398d290659f5d122c36c3eb43d54f4bab7f28467d"
       },
       {
         "id": "stepstone:947468",
@@ -1619,41 +1606,11 @@
         "url": "https://www.stepstone.at/stellenangebote--Anwaltsassistent-in-d-f-m-Wien-Fellner-Wratzfeld-Partner-Rechtsanwaelte--947468-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-29T00:24:54+01:00",
+        "published_at": "2026-12-29T00:52:18+01:00",
         "department": "Home Office",
         "snippet": "Making it happen. That’s law. Shaping the future. That’s law. fwp. That’s law. Unsere tägliche Arbeit ist von Werten geprägt, die uns zu dem machen, was wir sind - eine der Top-Wirtschaftssozietäten in Österreich. Kompetenz, Teamgeist und Zielorientierung bilden unsere Eckpfeiler. Mit rund 140 Mita",
         "first_seen": "2026-06-30T20:54:00.747169Z",
-        "fingerprint": "060316ed32120d5f7c442aff70d1b11d20b1b2266183155d0430ab582f279a16"
-      },
-      {
-        "id": "stepstone:1017825",
-        "source": "stepstone",
-        "title": "AI Solutions Engineer (w/m/x)",
-        "company": "Taylor Wessing Austria",
-        "location": "Vienna",
-        "url": "https://www.stepstone.at/stellenangebote--AI-Solutions-Engineer-w-m-x-Vienna-Taylor-Wessing-Austria--1017825-inline.html",
-        "salary": null,
-        "employment_type": null,
-        "published_at": "2026-12-26T01:26:50+01:00",
-        "department": null,
-        "snippet": "Taylor Wessing ist eine globale Anwaltssozietät, die den innovativsten Menschen und Unternehmen der Welt beratend zur Seite steht. Unsere 16 Offices in 11 Jurisdiktionen verbinden das Beste aus lokalem Business-, Industrie- und Kultur Know-how mit internationaler Erfahrung, um unseren Mandant:innen",
-        "first_seen": "2026-11-26T11:08:10.560308Z",
-        "fingerprint": "f2bb5443322fe3e9f2b608830566c8c684526842df4a48eddb91e687564fa10c"
-      },
-      {
-        "id": "stepstone:1015367",
-        "source": "stepstone",
-        "title": "Erfahrener Projektmanager im Anlagenbau (m/w/d)",
-        "company": "HR Group Personaldienstleistung GmbH",
-        "location": "Wien",
-        "url": "https://www.stepstone.at/stellenangebote--Erfahrener-Projektmanager-im-Anlagenbau-m-w-d-Wien-HR-Group-Personaldienstleistung-GmbH--1015367-inline.html",
-        "salary": null,
-        "employment_type": null,
-        "published_at": "2026-12-25T13:46:08+01:00",
-        "department": null,
-        "snippet": "Die HR Group Personaldienstleistung ist spezialisiert auf Human Resources Management. Unsere Zielgruppen sind Fach- und Führungskräfte im kaufmännischen und technischen Bereich. Wir begleiten Absolvent:innen, Fachkräfte und Spezialist:innen auf ihrem Karriereweg und unterst",
-        "first_seen": "2026-11-27T21:08:00.076569Z",
-        "fingerprint": "df8c26da08c45de545c27123b33a0fe41d74ba4da660f808a5dc2ee1c604aa40"
+        "fingerprint": "c89b1e5668b31a34df0c6643e8e5b3916bdeaffa405b781b15bf1b23ae6063c1"
       },
       {
         "id": "stepstone:1017948",
@@ -1664,11 +1621,41 @@
         "url": "https://www.stepstone.at/stellenangebote--Senior-Project-Engineering-Manager-m-f-d-Wien-Andritz-AG--1017948-inline.html",
         "salary": null,
         "employment_type": "Home Office",
-        "published_at": "2026-12-24T06:27:19+01:00",
+        "published_at": "2026-12-31T02:48:06+01:00",
         "department": "Home Office",
         "snippet": "Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Wenn es um zukünftige Engineering-Technologien geht, stehen wir mit unseren Lösungen, die den Erfolg uns",
         "first_seen": "2026-12-28T16:59:23.930988Z",
-        "fingerprint": "94853da825c27023c9383668106165efdb5a63ee7103854482bb6461dd23a7f0"
+        "fingerprint": "475d17bb1b59d510a5b2cbd482ccbacf05d715fa368268c55b0a900a1704221a"
+      },
+      {
+        "id": "stepstone:1017825",
+        "source": "stepstone",
+        "title": "AI Solutions Engineer (w/m/x)",
+        "company": "Taylor Wessing Austria",
+        "location": "Vienna",
+        "url": "https://www.stepstone.at/stellenangebote--AI-Solutions-Engineer-w-m-x-Vienna-Taylor-Wessing-Austria--1017825-inline.html",
+        "salary": null,
+        "employment_type": null,
+        "published_at": "2026-12-26T09:41:51+01:00",
+        "department": null,
+        "snippet": "Taylor Wessing ist eine globale Anwaltssozietät, die den innovativsten Menschen und Unternehmen der Welt beratend zur Seite steht. Unsere 16 Offices in 11 Jurisdiktionen verbinden das Beste aus lokalem Business-, Industrie- und Kultur Know-how mit internationaler Erfahrung, um unseren Mandant:innen",
+        "first_seen": "2026-11-26T11:08:10.560308Z",
+        "fingerprint": "99c87dfc95fa6ca89066dcbdaa188cb69f1d5ce640b7683f9c6af752e2bfbb0b"
+      },
+      {
+        "id": "stepstone:1015367",
+        "source": "stepstone",
+        "title": "Erfahrener Projektmanager im Anlagenbau (m/w/d)",
+        "company": "HR Group Personaldienstleistung GmbH",
+        "location": "Wien",
+        "url": "https://www.stepstone.at/stellenangebote--Erfahrener-Projektmanager-im-Anlagenbau-m-w-d-Wien-HR-Group-Personaldienstleistung-GmbH--1015367-inline.html",
+        "salary": null,
+        "employment_type": null,
+        "published_at": "2026-12-25T01:35:04+01:00",
+        "department": null,
+        "snippet": "Die HR Group Personaldienstleistung ist spezialisiert auf Human Resources Management. Unsere Zielgruppen sind Fach- und Führungskräfte im kaufmännischen und technischen Bereich. Wir begleiten Absolvent:innen, Fachkräfte und Spezialist:innen auf ihrem Karriereweg und unterst",
+        "first_seen": "2026-11-27T21:08:00.076569Z",
+        "fingerprint": "69c6fae92fc5ea05ca72d0ae2b6973e3e4d652cfd866b04eceb22f59cf319250"
       },
       {
         "id": "stepstone:1001468",
